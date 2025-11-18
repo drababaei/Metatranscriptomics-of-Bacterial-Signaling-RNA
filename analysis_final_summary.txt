@@ -1,0 +1,44 @@
+================================================================================ 
+                    CROSS-KINGDOM SIGNALING ANALYSIS SUMMARY                    
+================================================================================ 
+
+ANALYSIS COMPLETED:  2025-11-17 
+
+KEY STATISTICS:
+• Total bacterial transcripts analyzed:  1697 
+• High-priority candidates identified:   716 
+• Candidates with known signaling homology:  64 
+• Candidates with host co-expression:      1 
+
+TOP CANDIDATES:
+1. Gene_00659 - toxin (Score: 9.16)
+2. Gene_00079 - tRNA fragment (Score: 9.00)
+3. Gene_00615 - tRNA fragment (Score: 9.00)
+4. Gene_00806 - non-coding RNA (Score: 9.00)
+5. Gene_00822 - riboswitch (Score: 9.00)
+
+MOST COMMON FUNCTIONS:
+• lipoprotein 
+• effector protein 
+• quorum sensing protein 
+• tRNA fragment 
+• non-coding RNA 
+
+RECOMMENDATIONS:
+1. Validate top candidate Gene_00659 (toxin) first
+2. Focus on tRNA fragments and non-coding RNAs
+3. Investigate candidates with known signaling RNA homology
+4. Test signaling mechanisms in host-cell assays
+
+OUTPUT FILES:
+• analysis_final_summary.txt 
+• blast_results.tsv 
+• count_matrix.tsv 
+• enhanced_annotation_with_signaling_scores.tsv 
+• final_prioritized_candidates.tsv 
+• high_confidence_signaling_candidates.tsv 
+• known_signaling_rnas.txt 
+• known_signaling_rnas_database.csv 
+• sample_metadata.tsv 
+• taxonomy_table.tsv 
+• top_cross_kingdom_candidates.tsv 

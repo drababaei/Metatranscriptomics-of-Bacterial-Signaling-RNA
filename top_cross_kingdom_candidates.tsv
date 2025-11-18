@@ -1,0 +1,717 @@
+GeneID	Description	Signaling_Score	Evidence_Score	Coexpression_Score	Final_Priority_Score	Evidence_Summary	Known_Signaling_Name	rho	AdjPval
+Gene_00659	toxin	2	8	1.15963374892394	9.15963374892394	KnownHomology|HighConfidence|Coexpression	CRISPR_DR	-0.579816874461968	0.29809381374321
+Gene_00079	tRNA fragment	3	9	0	9	KnownHomology|HighConfidence|	RNAIII	0.175955990436253	0.874050933137913
+Gene_00615	tRNA fragment	3	9	0	9	KnownHomology|HighConfidence|	CsrB_RsmZ_RNA	0.0893515997618511	0.963623768506578
+Gene_00806	non-coding RNA	3	9	0	9	KnownHomology|HighConfidence|	RNAIII	0.117905054304994	0.911669219302095
+Gene_00822	riboswitch	3	9	0	9	KnownHomology|HighConfidence|	RNAIII	-0.0179632881105542	0.983991380439686
+Gene_00832	non-coding RNA	3	9	0	9	KnownHomology|HighConfidence|	Spot42_RNA	-0.149160661943423	0.911669219302095
+Gene_00892	tRNA fragment	3	9	0	9	KnownHomology|HighConfidence|	CsrB_RsmZ_RNA	0.2852574997353	0.834917064543766
+Gene_01174	non-coding RNA	3	9	0	9	KnownHomology|HighConfidence|	CsrB_RsmZ_RNA	0.227891706463307	0.834917064543766
+Gene_01250	non-coding RNA	3	9	0	9	KnownHomology|HighConfidence|	SRA_RNA	-0.118294824142674	0.911669219302095
+Gene_01265	tRNA fragment	3	9	0	9	KnownHomology|HighConfidence|	6S_RNA	0.0141742857011329	0.983991380439686
+Gene_01668	non-coding RNA	3	9	0	9	KnownHomology|HighConfidence|	c-di-GMP_I_riboswitch	0.328689362845387	0.821680103879951
+Gene_00008	pore-forming toxin	2	8	0	8	KnownHomology|HighConfidence|	GcvB_RNA	-0.352442421282857	0.821680103879951
+Gene_00049	effector protein	2	8	0	8	KnownHomology|HighConfidence|	CRISPR_DR	-0.130562435535248	0.911669219302095
+Gene_00086	effector protein	2	8	0	8	KnownHomology|HighConfidence|	SAM_riboswitch	0.0308121991158251	0.983991380439686
+Gene_00152	adhesin	2	8	0	8	KnownHomology|HighConfidence|	Group_I_intron	-0.237556850155247	0.834917064543766
+Gene_00292	pilin	2	8	0	8	KnownHomology|HighConfidence|	6S_RNA	0.231342237322178	0.834917064543766
+Gene_00321	flagellin	2	8	0	8	KnownHomology|HighConfidence|	6S_RNA	-0.0454152801767385	0.983991380439686
+Gene_00351	adhesin	2	8	0	8	KnownHomology|HighConfidence|	c-di-GMP_I_riboswitch	-0.041636964247078	0.983991380439686
+Gene_00600	effector protein	2	8	0	8	KnownHomology|HighConfidence|	c-di-GMP_I_riboswitch	0.293230535442187	0.821680103879951
+Gene_00692	effector protein	2	8	0	8	KnownHomology|HighConfidence|	SAM_riboswitch	0.138073825437347	0.911669219302095
+Gene_00740	toxin	2	8	0	8	KnownHomology|HighConfidence|	Cyano_2_RNA	-0.379067392929065	0.795064143959449
+Gene_00919	pore-forming toxin	2	8	0	8	KnownHomology|HighConfidence|	CRISPR_DR	0.202995955278749	0.834917064543766
+Gene_00961	pilin	2	8	0	8	KnownHomology|HighConfidence|	RNAIII	-0.0187567299449813	0.983991380439686
+Gene_01017	flagellin	2	8	0	8	KnownHomology|HighConfidence|	VR_RNA	0.109860846820605	0.911669219302095
+Gene_01029	quorum sensing protein	2	8	0	8	KnownHomology|HighConfidence|	c-di-GMP_II_riboswitch	-0.0281711534773258	0.983991380439686
+Gene_01160	quorum sensing protein	2	8	0	8	KnownHomology|HighConfidence|	GcvB_RNA	-0.0214362627942644	0.983991380439686
+Gene_01184	secretion system protein	2	8	0	8	KnownHomology|HighConfidence|	GcvB_RNA	0.309932632900406	0.821680103879951
+Gene_01201	pore-forming toxin	2	8	0	8	KnownHomology|HighConfidence|	Cyano_30C_RNA	-0.0100583581444425	0.983991380439686
+Gene_01213	pilin	2	8	0	8	KnownHomology|HighConfidence|	GcvB_RNA	-0.373267783574567	0.795064143959449
+Gene_01282	effector protein	2	8	0	8	KnownHomology|HighConfidence|	Group_I_intron	-0.0783510206088123	0.980720024558343
+Gene_01357	lipoprotein	2	8	0	8	KnownHomology|HighConfidence|	CRISPR_DR	-0.198958771433613	0.834917064543766
+Gene_01387	secretion system protein	2	8	0	8	KnownHomology|HighConfidence|	c-di-GMP_II_riboswitch	-0.110043568270804	0.911669219302095
+Gene_01570	adhesin	2	8	0	8	KnownHomology|HighConfidence|	tRNA-Sec	-0.174813462344174	0.874050933137913
+Gene_01583	lipoprotein	2	8	0	8	KnownHomology|HighConfidence|	Cyano_2_RNA	-0.198439999815861	0.834917064543766
+Gene_01597	flagellin	2	8	0	8	KnownHomology|HighConfidence|	Cyano_2_RNA	-0.208642605441444	0.834917064543766
+Gene_01632	secretion system protein	2	8	0	8	KnownHomology|HighConfidence|	Cyano_30C_RNA	-0.0838435941724403	0.967917368740243
+Gene_01634	secretion system protein	2	8	0	8	KnownHomology|HighConfidence|	SAM_riboswitch	-0.0501798671314865	0.983991380439686
+Gene_01930	lipoprotein	2	8	0	8	KnownHomology|HighConfidence|	GcvB_RNA	-0.00178635523285536	0.993390309263647
+Gene_00005	non-coding RNA	3	6	0	6	|HighConfidence|		0.12229436129021	0.911669219302095
+Gene_00010	non-coding RNA	3	6	0	6	|HighConfidence|		-0.295641791037563	0.821680103879951
+Gene_00020	tRNA fragment	3	6	0	6	|HighConfidence|		-0.00893177616427682	0.983991380439686
+Gene_00035	riboswitch	3	6	0	6	|HighConfidence|		-0.364961438929064	0.795064143959449
+Gene_00056	tRNA fragment	3	6	0	6	|HighConfidence|		0.3355834035464	0.821680103879951
+Gene_00089	riboswitch	3	6	0	6	|HighConfidence|		0.150219772892289	0.911669219302095
+Gene_00092	riboswitch	3	6	0	6	|HighConfidence|		-0.440731696019602	0.795064143959449
+Gene_00118	small regulatory RNA	3	6	0	6	|HighConfidence|		0.10940776775562	0.911669219302095
+Gene_00121	non-coding RNA	3	6	0	6	|HighConfidence|		-0.0669883212320761	0.983991380439686
+Gene_00123	non-coding RNA	3	6	0	6	|HighConfidence|		0.0308121991158251	0.983991380439686
+Gene_00125	tRNA fragment	3	6	0	6	|HighConfidence|		0.116879112819795	0.911669219302095
+Gene_00134	tRNA fragment	3	6	0	6	|HighConfidence|		-0.0644049598110114	0.983991380439686
+Gene_00140	small regulatory RNA	3	6	0	6	|HighConfidence|		-0.313181869872347	0.821680103879951
+Gene_00146	riboswitch	3	6	0	6	|HighConfidence|		0.195680785719154	0.834917064543766
+Gene_00147	riboswitch	3	6	0	6	|HighConfidence|		-0.237027777263654	0.834917064543766
+Gene_00166	tRNA fragment	3	6	0	6	|HighConfidence|		0.0440174273083215	0.983991380439686
+Gene_00177	riboswitch	3	6	0	6	|HighConfidence|		0.249673795154977	0.834917064543766
+Gene_00188	riboswitch	3	6	0	6	|HighConfidence|		-0.13821472174813	0.911669219302095
+Gene_00193	tRNA fragment	3	6	0	6	|HighConfidence|		0.0894751784884015	0.963623768506578
+Gene_00196	non-coding RNA	3	6	0	6	|HighConfidence|		0.203495390022694	0.834917064543766
+Gene_00201	small regulatory RNA	3	6	0	6	|HighConfidence|		-0.14414443386274	0.911669219302095
+Gene_00211	small regulatory RNA	3	6	0	6	|HighConfidence|		0.121810267744111	0.911669219302095
+Gene_00217	small regulatory RNA	3	6	0	6	|HighConfidence|		0.202426517669304	0.834917064543766
+Gene_00223	riboswitch	3	6	0	6	|HighConfidence|		0.412648058789589	0.795064143959449
+Gene_00236	non-coding RNA	3	6	0	6	|HighConfidence|		-0.294036414419588	0.821680103879951
+Gene_00247	non-coding RNA	3	6	0	6	|HighConfidence|		-0.00698696618103669	0.983991380439686
+Gene_00264	tRNA fragment	3	6	0	6	|HighConfidence|		0.172749106982557	0.874050933137913
+Gene_00274	non-coding RNA	3	6	0	6	|HighConfidence|		-0.0246253390363354	0.983991380439686
+Gene_00290	non-coding RNA	3	6	0	6	|HighConfidence|		0.205121211256778	0.834917064543766
+Gene_00303	small regulatory RNA	3	6	0	6	|HighConfidence|		0.0933169458936416	0.963623768506578
+Gene_00314	tRNA fragment	3	6	0	6	|HighConfidence|		0.0279478647241468	0.983991380439686
+Gene_00322	small regulatory RNA	3	6	0	6	|HighConfidence|		-0.189280012354509	0.834917064543766
+Gene_00330	tRNA fragment	3	6	0	6	|HighConfidence|		-0.118792622984882	0.911669219302095
+Gene_00333	non-coding RNA	3	6	0	6	|HighConfidence|		-0.0294748613421135	0.983991380439686
+Gene_00339	tRNA fragment	3	6	0	6	|HighConfidence|		0.305633035430679	0.821680103879951
+Gene_00353	riboswitch	3	6	0	6	|HighConfidence|		-0.147018207209794	0.911669219302095
+Gene_00366	small regulatory RNA	3	6	0	6	|HighConfidence|		-0.0669064895086487	0.983991380439686
+Gene_00370	riboswitch	3	6	0	6	|HighConfidence|		0.017525159132248	0.983991380439686
+Gene_00392	non-coding RNA	3	6	0	6	|HighConfidence|		0.0875465169383794	0.963623768506578
+Gene_00394	tRNA fragment	3	6	0	6	|HighConfidence|		0.31904838904863	0.821680103879951
+Gene_00396	tRNA fragment	3	6	0	6	|HighConfidence|		0.387703986658511	0.795064143959449
+Gene_00398	non-coding RNA	3	6	0	6	|HighConfidence|		-0.227129924910939	0.834917064543766
+Gene_00411	small regulatory RNA	3	6	0	6	|HighConfidence|		0.0385363392499551	0.983991380439686
+Gene_00412	non-coding RNA	3	6	0	6	|HighConfidence|		-0.123145278940772	0.911669219302095
+Gene_00433	small regulatory RNA	3	6	0	6	|HighConfidence|		-0.0692243785723796	0.983991380439686
+Gene_00445	tRNA fragment	3	6	0	6	|HighConfidence|		0.203291845934077	0.834917064543766
+Gene_00479	riboswitch	3	6	0	6	|HighConfidence|		0.0341740603078836	0.983991380439686
+Gene_00480	small regulatory RNA	3	6	0	6	|HighConfidence|		-0.441925610950571	0.795064143959449
+Gene_00484	small regulatory RNA	3	6	0	6	|HighConfidence|		0.26311017832728	0.834917064543766
+Gene_00485	non-coding RNA	3	6	0	6	|HighConfidence|		0.222728182180107	0.834917064543766
+Gene_00493	riboswitch	3	6	0	6	|HighConfidence|		-0.191338779288004	0.834917064543766
+Gene_00494	small regulatory RNA	3	6	0	6	|HighConfidence|		0.398923303987255	0.795064143959449
+Gene_00503	non-coding RNA	3	6	0	6	|HighConfidence|		-0.14648112909414	0.911669219302095
+Gene_00519	tRNA fragment	3	6	0	6	|HighConfidence|		-0.0267258676766782	0.983991380439686
+Gene_00523	small regulatory RNA	3	6	0	6	|HighConfidence|		-0.235933410372603	0.834917064543766
+Gene_00525	riboswitch	3	6	0	6	|HighConfidence|		0.127125624882036	0.911669219302095
+Gene_00528	riboswitch	3	6	0	6	|HighConfidence|		0.274823859873572	0.834917064543766
+Gene_00532	riboswitch	3	6	0	6	|HighConfidence|		-0.398357216926746	0.795064143959449
+Gene_00542	non-coding RNA	3	6	0	6	|HighConfidence|		-0.241830639286234	0.834917064543766
+Gene_00543	non-coding RNA	3	6	0	6	|HighConfidence|		-0.194967395346259	0.834917064543766
+Gene_00586	tRNA fragment	3	6	0	6	|HighConfidence|		0.0525030813416207	0.983991380439686
+Gene_00587	non-coding RNA	3	6	0	6	|HighConfidence|		0.247164106913505	0.834917064543766
+Gene_00589	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00590	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00597	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00607	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00608	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_00613	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_00627	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00630	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00633	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00648	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00651	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00653	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_00662	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00664	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00674	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00678	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00689	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00690	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00698	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00706	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00714	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00722	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00737	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00752	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00757	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00765	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00780	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_00788	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00801	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00803	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00804	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00817	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00819	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00828	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00836	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_00860	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00870	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_00878	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00900	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_00911	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_00912	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00917	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_00925	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00932	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_00936	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_00953	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00958	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00985	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_00994	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01001	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01008	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01027	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01036	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01080	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01120	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01132	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01149	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01158	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01189	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01192	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01203	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01205	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01212	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01216	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01243	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01258	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01269	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01272	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01277	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01300	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01304	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01306	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01312	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01319	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01330	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01341	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01383	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01398	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01407	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01432	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01436	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01441	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01448	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01454	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01472	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01475	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01480	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01518	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01521	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01538	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01540	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01550	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01552	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01554	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01587	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01594	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01600	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01616	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01625	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01627	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01633	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01637	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01639	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01642	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01653	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01664	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01682	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01702	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01716	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01718	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01746	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01761	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01764	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01811	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01819	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01821	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01828	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01841	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01847	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01874	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01906	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01909	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01912	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01922	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01929	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01940	non-coding RNA	3	6	0	6	|HighConfidence|			
+Gene_01941	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01960	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01965	tRNA fragment	3	6	0	6	|HighConfidence|			
+Gene_01974	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_01980	riboswitch	3	6	0	6	|HighConfidence|			
+Gene_01986	small regulatory RNA	3	6	0	6	|HighConfidence|			
+Gene_00002	pilin	2	5	0	5	|HighConfidence|			
+Gene_00009	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00011	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00013	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00014	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00018	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00019	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00021	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00027	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00036	pilin	2	5	0	5	|HighConfidence|			
+Gene_00039	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00041	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00048	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00060	pilin	2	5	0	5	|HighConfidence|			
+Gene_00064	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00071	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00077	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00080	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00084	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00087	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00088	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00090	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00099	toxin	2	5	0	5	|HighConfidence|			
+Gene_00104	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00120	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00128	toxin	2	5	0	5	|HighConfidence|			
+Gene_00131	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00136	toxin	2	5	0	5	|HighConfidence|			
+Gene_00137	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00138	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00142	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00154	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00163	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00169	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00171	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00172	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00175	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00176	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00179	toxin	2	5	0	5	|HighConfidence|			
+Gene_00182	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00185	pilin	2	5	0	5	|HighConfidence|			
+Gene_00186	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00189	pilin	2	5	0	5	|HighConfidence|			
+Gene_00192	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00198	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00204	toxin	2	5	0	5	|HighConfidence|			
+Gene_00207	toxin	2	5	0	5	|HighConfidence|			
+Gene_00220	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00224	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00225	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00228	toxin	2	5	0	5	|HighConfidence|			
+Gene_00230	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00231	toxin	2	5	0	5	|HighConfidence|			
+Gene_00243	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00245	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00251	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00253	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00254	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00256	peptidase	1	5	0	5	KnownHomology||	VR_RNA		
+Gene_00262	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00266	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00275	pilin	2	5	0	5	|HighConfidence|			
+Gene_00277	toxin	2	5	0	5	|HighConfidence|			
+Gene_00283	pilin	2	5	0	5	|HighConfidence|			
+Gene_00288	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00299	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00317	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00318	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00319	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00326	toxin	2	5	0	5	|HighConfidence|			
+Gene_00328	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00329	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00331	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00341	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00358	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00369	toxin	2	5	0	5	|HighConfidence|			
+Gene_00372	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00376	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00377	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00380	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00390	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00395	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00403	toxin	2	5	0	5	|HighConfidence|			
+Gene_00404	toxin	2	5	0	5	|HighConfidence|			
+Gene_00405	pilin	2	5	0	5	|HighConfidence|			
+Gene_00407	pilin	2	5	0	5	|HighConfidence|			
+Gene_00415	lyase	1	5	0	5	KnownHomology||	Cyano_2_RNA		
+Gene_00421	pilin	2	5	0	5	|HighConfidence|			
+Gene_00422	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00424	peptidoglycan hydrolase	1	5	0	5	KnownHomology||	Cyano_2_RNA		
+Gene_00426	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00428	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00436	toxin	2	5	0	5	|HighConfidence|			
+Gene_00442	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00450	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00457	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00460	toxin	2	5	0	5	|HighConfidence|			
+Gene_00461	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00471	toxin	2	5	0	5	|HighConfidence|			
+Gene_00472	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00475	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00481	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00487	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00490	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00491	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00492	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00495	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00497	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00500	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00502	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00505	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00506	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00508	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00510	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00512	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00514	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00515	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00522	pilin	2	5	0	5	|HighConfidence|			
+Gene_00530	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00531	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00533	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00536	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00538	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00544	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00545	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00548	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00549	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00550	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00552	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00553	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00554	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00555	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00556	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00557	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00560	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00561	pilin	2	5	0	5	|HighConfidence|			
+Gene_00567	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00568	pilin	2	5	0	5	|HighConfidence|			
+Gene_00569	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00571	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00573	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00577	pilin	2	5	0	5	|HighConfidence|			
+Gene_00585	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00593	toxin	2	5	0	5	|HighConfidence|			
+Gene_00599	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00602	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00605	pilin	2	5	0	5	|HighConfidence|			
+Gene_00619	toxin	2	5	0	5	|HighConfidence|			
+Gene_00624	peptidoglycan hydrolase	1	5	0	5	KnownHomology||	CsrB_RsmZ_RNA		
+Gene_00646	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00655	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00666	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00673	toxin	2	5	0	5	|HighConfidence|			
+Gene_00675	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00699	toxin	2	5	0	5	|HighConfidence|			
+Gene_00705	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00707	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00708	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00709	toxin	2	5	0	5	|HighConfidence|			
+Gene_00717	toxin	2	5	0	5	|HighConfidence|			
+Gene_00720	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00725	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00727	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00728	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00729	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00730	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00732	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00741	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00751	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00756	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00762	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00772	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00773	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00779	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00782	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00786	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00789	toxin	2	5	0	5	|HighConfidence|			
+Gene_00791	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00795	pilin	2	5	0	5	|HighConfidence|			
+Gene_00798	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00805	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00807	toxin	2	5	0	5	|HighConfidence|			
+Gene_00825	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00834	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00838	toxin	2	5	0	5	|HighConfidence|			
+Gene_00839	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00841	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00845	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00846	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00849	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00852	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00855	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00861	pilin	2	5	0	5	|HighConfidence|			
+Gene_00862	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_00867	toxin	2	5	0	5	|HighConfidence|			
+Gene_00874	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00875	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00880	effector protein	2	5	0	5	|HighConfidence|			
+Gene_00881	toxin	2	5	0	5	|HighConfidence|			
+Gene_00882	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00886	toxin	2	5	0	5	|HighConfidence|			
+Gene_00887	pilin	2	5	0	5	|HighConfidence|			
+Gene_00894	pilin	2	5	0	5	|HighConfidence|			
+Gene_00910	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00913	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00914	pilin	2	5	0	5	|HighConfidence|			
+Gene_00927	pilin	2	5	0	5	|HighConfidence|			
+Gene_00928	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00937	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00941	toxin	2	5	0	5	|HighConfidence|			
+Gene_00948	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_00949	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00959	pilin	2	5	0	5	|HighConfidence|			
+Gene_00962	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00966	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00967	adhesin	2	5	0	5	|HighConfidence|			
+Gene_00969	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00970	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_00971	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_00976	toxin	2	5	0	5	|HighConfidence|			
+Gene_00979	pilin	2	5	0	5	|HighConfidence|			
+Gene_00998	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01000	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01002	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01004	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01005	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01006	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01012	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01014	toxin	2	5	0	5	|HighConfidence|			
+Gene_01020	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01022	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01023	peptidase	1	5	0	5	KnownHomology||	SRA_RNA		
+Gene_01024	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01031	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01035	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01039	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01040	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01041	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01042	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01043	pilin	2	5	0	5	|HighConfidence|			
+Gene_01044	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01047	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01050	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01053	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01054	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01060	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01062	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01064	pilin	2	5	0	5	|HighConfidence|			
+Gene_01069	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01070	toxin	2	5	0	5	|HighConfidence|			
+Gene_01081	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01082	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01093	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01107	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01109	pilin	2	5	0	5	|HighConfidence|			
+Gene_01110	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01123	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01125	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01130	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01142	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01145	toxin	2	5	0	5	|HighConfidence|			
+Gene_01146	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01147	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01151	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01154	pilin	2	5	0	5	|HighConfidence|			
+Gene_01157	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01161	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01162	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01165	pilin	2	5	0	5	|HighConfidence|			
+Gene_01167	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01168	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01171	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01173	toxin	2	5	0	5	|HighConfidence|			
+Gene_01188	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01199	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01221	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01222	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01223	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01229	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01230	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01231	pilin	2	5	0	5	|HighConfidence|			
+Gene_01234	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01237	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01240	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01245	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01253	toxin	2	5	0	5	|HighConfidence|			
+Gene_01255	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01262	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01263	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01266	pilin	2	5	0	5	|HighConfidence|			
+Gene_01268	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01275	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01276	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01280	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01283	pilin	2	5	0	5	|HighConfidence|			
+Gene_01287	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01290	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01301	glycosyltransferase	1	5	0	5	KnownHomology||	GcvB_RNA		
+Gene_01307	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01311	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01316	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01320	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01321	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01323	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01325	toxin	2	5	0	5	|HighConfidence|			
+Gene_01326	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01333	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01335	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01337	toxin	2	5	0	5	|HighConfidence|			
+Gene_01342	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01344	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01346	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01359	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01371	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01382	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01385	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01391	pilin	2	5	0	5	|HighConfidence|			
+Gene_01394	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01414	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01415	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01417	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01418	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01419	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01426	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01431	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01433	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01435	toxin	2	5	0	5	|HighConfidence|			
+Gene_01444	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01452	peptidoglycan hydrolase	1	5	0	5	KnownHomology||	6S_RNA		
+Gene_01466	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01469	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01473	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01476	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01477	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01479	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01482	toxin	2	5	0	5	|HighConfidence|			
+Gene_01483	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01484	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01490	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01493	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01497	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01499	pilin	2	5	0	5	|HighConfidence|			
+Gene_01500	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01506	toxin	2	5	0	5	|HighConfidence|			
+Gene_01507	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01509	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01514	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01527	pilin	2	5	0	5	|HighConfidence|			
+Gene_01528	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01530	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01531	toxin	2	5	0	5	|HighConfidence|			
+Gene_01532	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01542	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01544	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01545	toxin	2	5	0	5	|HighConfidence|			
+Gene_01548	pilin	2	5	0	5	|HighConfidence|			
+Gene_01557	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01560	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01562	pilin	2	5	0	5	|HighConfidence|			
+Gene_01563	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01569	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01572	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01573	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01579	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01581	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01582	pilin	2	5	0	5	|HighConfidence|			
+Gene_01585	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01586	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01588	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01589	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01596	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01601	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01603	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01604	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01607	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01609	peptidoglycan hydrolase	1	5	0	5	KnownHomology||	CRISPR_DR		
+Gene_01615	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01624	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01626	toxin	2	5	0	5	|HighConfidence|			
+Gene_01628	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01635	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01641	toxin	2	5	0	5	|HighConfidence|			
+Gene_01646	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01647	pilin	2	5	0	5	|HighConfidence|			
+Gene_01651	toxin	2	5	0	5	|HighConfidence|			
+Gene_01663	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01681	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01692	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01695	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01698	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01700	toxin	2	5	0	5	|HighConfidence|			
+Gene_01705	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01709	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01712	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01714	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01730	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01733	pilin	2	5	0	5	|HighConfidence|			
+Gene_01737	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01743	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01747	pilin	2	5	0	5	|HighConfidence|			
+Gene_01749	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01750	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01758	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01759	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01763	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01768	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01770	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01772	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01777	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01778	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01781	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01782	pilin	2	5	0	5	|HighConfidence|			
+Gene_01786	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01789	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01798	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01801	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01807	toxin	2	5	0	5	|HighConfidence|			
+Gene_01808	pilin	2	5	0	5	|HighConfidence|			
+Gene_01810	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01813	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01815	pilin	2	5	0	5	|HighConfidence|			
+Gene_01816	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01820	pilin	2	5	0	5	|HighConfidence|			
+Gene_01823	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01829	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01830	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01834	pilin	2	5	0	5	|HighConfidence|			
+Gene_01835	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01836	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01837	peptidoglycan hydrolase	1	5	0	5	KnownHomology||	VR_RNA		
+Gene_01838	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01843	pilin	2	5	0	5	|HighConfidence|			
+Gene_01845	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01848	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01859	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01861	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01864	toxin	2	5	0	5	|HighConfidence|			
+Gene_01868	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01882	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01884	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01893	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01897	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01901	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01904	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01907	lipoprotein	2	5	0	5	|HighConfidence|			
+Gene_01913	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01914	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01915	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01921	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01926	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01932	pilin	2	5	0	5	|HighConfidence|			
+Gene_01935	adhesin	2	5	0	5	|HighConfidence|			
+Gene_01937	flagellin	2	5	0	5	|HighConfidence|			
+Gene_01942	toxin	2	5	0	5	|HighConfidence|			
+Gene_01956	pilin	2	5	0	5	|HighConfidence|			
+Gene_01959	pilin	2	5	0	5	|HighConfidence|			
+Gene_01961	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01962	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01963	toxin	2	5	0	5	|HighConfidence|			
+Gene_01964	hydrolase	1	5	0	5	KnownHomology||	6S_RNA		
+Gene_01967	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01975	effector protein	2	5	0	5	|HighConfidence|			
+Gene_01982	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01983	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01989	secretion system protein	2	5	0	5	|HighConfidence|			
+Gene_01992	quorum sensing protein	2	5	0	5	|HighConfidence|			
+Gene_01996	pore-forming toxin	2	5	0	5	|HighConfidence|			
+Gene_01999	flagellin	2	5	0	5	|HighConfidence|			
+Gene_00103	bacteriocin	0	4	0	4	KnownHomology||	Cyano_2_RNA		
+Gene_00107	membrane vesicle protein	0	4	0	4	KnownHomology||	6S_RNA		
+Gene_00114	ribosomal protein	0	4	0	4	KnownHomology||	c-di-GMP_I_riboswitch		
+Gene_00170	secretion ATPase	0	4	0	4	KnownHomology||	SAM_riboswitch		
+Gene_00181	virulence factor	0	4	0	4	KnownHomology||	6S_RNA		
+Gene_00335	membrane vesicle protein	0	4	0	4	KnownHomology||	CRISPR_DR		
+Gene_00649	secretion ATPase	0	4	0	4	KnownHomology||	c-di-GMP_II_riboswitch		
+Gene_00711	extracellular RNA	0	4	0	4	KnownHomology||	Group_I_intron		
+Gene_00942	secretion ATPase	0	4	0	4	KnownHomology||	c-di-GMP_II_riboswitch		
+Gene_01279	two-component system	0	4	0	4	KnownHomology||	6S_RNA		
+Gene_01367	two-component system	0	4	0	4	KnownHomology||	c-di-GMP_II_riboswitch		
+Gene_01396	secretion ATPase	0	4	0	4	KnownHomology||	CsrB_RsmZ_RNA		
+Gene_01662	two-component system	0	4	0	4	KnownHomology||	CRISPR_DR		
+Gene_01697	two-component system	0	4	0	4	KnownHomology||	Cyano_2_RNA		
+Gene_01860	secretion ATPase	0	4	0	4	KnownHomology||	Group_I_intron		
+Gene_01881	ABC transporter	0	4	0	4	KnownHomology||	CsrB_RsmZ_RNA		

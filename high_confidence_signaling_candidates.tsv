@@ -1,0 +1,691 @@
+Kingdom	Phylum	Class	Order	Family	Genus	Species	GeneID	Subject_ID	Identity	Evalue	Description	RNA_signaling	Protein_signaling	Structural_signaling	Metabolic_signaling	Signaling_Score
+Bacteria	Proteobacteria	Clostridia	Clostridiales	Enterobacteriaceae	Akkermansia	""	Gene_00005	ref|XP_6137804|	76.6	1.6364229588139e-12	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Actinobacteria	Clostridiales	Bifidobacteriaceae	""	Faecalibacterium_prausnitzii	Gene_00010	ref|XP_4054848|	91	4.04124547472996e-13	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	""	Enterobacterales	""	Bacteroides	Bacteroides_fragilis	Gene_00020	ref|XP_4964827|	68.8	4.2331141387508e-24	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	""	Bifidobacteriales	Enterobacteriaceae	Escherichia	""	Gene_00035	ref|XP_5292253|	69	8.13594773323175e-10	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Actinobacteria	Bacteroidales	Ruminococcaceae	Bifidobacterium	Akkermansia_muciniphila	Gene_00056	ref|XP_7608247|	79.7	3.31088665393094e-46	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Verrucomicrobiae	Bacteroidales	""	Bifidobacterium	Bifidobacterium_longum	Gene_00079	ref|XP_9735610|	79.1	2.43893564712239e-08	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	""	Bifidobacteriales	Bacteroidaceae	Bifidobacterium	""	Gene_00089	ref|XP_3837269|	81.9	8.55537295791255e-28	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Verrucomicrobiae	Clostridiales	""	Bifidobacterium	Bifidobacterium_longum	Gene_00092	ref|XP_9052870|	85.1	2.56798744431189e-38	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Verrucomicrobiae	Clostridiales	Bifidobacteriaceae	Escherichia	""	Gene_00118	ref|XP_8960290|	84.2	6.19748262616219e-27	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Bacteroidia	Bacteroidales	Bifidobacteriaceae	Bacteroides	Escherichia_coli	Gene_00121	ref|XP_3908436|	80.3	4.50963417182423e-25	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Gammaproteobacteria	Verrucomicrobiales	Lachnospiraceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_00123	ref|XP_3963124|	71.4	2.27266969746378e-50	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Verrucomicrobiae	Verrucomicrobiales	""	Faecalibacterium	Bacteroides_fragilis	Gene_00125	ref|XP_5423724|	91.9	6.94386822001295e-11	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Clostridia	Bifidobacteriales	""	Bacteroides	Bacteroides_fragilis	Gene_00134	ref|XP_3044985|	69.3	1.48808317998883e-42	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Gammaproteobacteria	Verrucomicrobiales	Lachnospiraceae	Escherichia	Escherichia_coli	Gene_00140	ref|XP_6808851|	77.6	5.63563681359611e-10	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	""	Bifidobacteriales	""	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_00146	ref|XP_4445436|	68.6	7.9724562941087e-36	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Verrucomicrobiae	""	""	Escherichia	Faecalibacterium_prausnitzii	Gene_00147	ref|XP_6330644|	61.4	1.85318544792371e-08	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Clostridia	Verrucomicrobiales	Bacteroidaceae	Faecalibacterium	Bifidobacterium_longum	Gene_00166	ref|XP_9252155|	71.3	8.09793220434307e-19	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Bacteroidales	""	""	Faecalibacterium_prausnitzii	Gene_00177	ref|XP_9101400|	79.1	2.30340341196162e-29	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Verrucomicrobiae	Bacteroidales	""	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_00188	ref|XP_8874790|	75.1	4.16160866577058e-15	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Verrucomicrobiae	Verrucomicrobiales	Lachnospiraceae	""	Faecalibacterium_prausnitzii	Gene_00193	ref|XP_1892590|	93	3.16108997307374e-15	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Actinobacteria	Bacteroidales	Bifidobacteriaceae	Akkermansia	Escherichia_coli	Gene_00196	ref|XP_2842838|	66.5	8.54892361400287e-08	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Actinobacteria	Verrucomicrobiales	""	Escherichia	Akkermansia_muciniphila	Gene_00201	ref|XP_1528085|	72.8	9.2970580800725e-38	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Verrucomicrobiae	Enterobacterales	Lachnospiraceae	""	Bacteroides_fragilis	Gene_00211	ref|XP_6342586|	76.7	4.81761625307366e-37	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Verrucomicrobiae	Bacteroidales	Enterobacteriaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_00217	ref|XP_3278273|	78	8.13294286329583e-29	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Bacteroidia	Bifidobacteriales	Bacteroidaceae	Bifidobacterium	""	Gene_00223	ref|XP_3588915|	82.5	1.1102137847517e-43	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Actinobacteria	Verrucomicrobiales	Enterobacteriaceae	Bacteroides	""	Gene_00236	ref|XP_2969418|	77.5	1.44724750302241e-29	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Verrucomicrobiae	Verrucomicrobiales	""	Bifidobacterium	Bifidobacterium_longum	Gene_00247	ref|XP_7504423|	77.5	1.5865647155924e-44	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Clostridia	Clostridiales	""	Escherichia	Faecalibacterium_prausnitzii	Gene_00264	ref|XP_6976751|	61.5	5.02228217762019e-35	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Clostridia	Enterobacterales	Bacteroidaceae	Bifidobacterium	""	Gene_00274	ref|XP_6293120|	98.9	2.80993751584523e-32	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	""	Enterobacterales	Lachnospiraceae	Faecalibacterium	Bifidobacterium_longum	Gene_00290	ref|XP_8640126|	93.9	7.12237578947736e-38	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Gammaproteobacteria	""	Bacteroidaceae	Bifidobacterium	""	Gene_00303	ref|XP_1225617|	64	1.04643299314045e-32	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Actinobacteria	""	Bacteroidaceae	Bacteroides	Bifidobacterium_longum	Gene_00314	ref|XP_3284021|	96.6	1.81264813475208e-16	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Verrucomicrobiae	Verrucomicrobiales	Bacteroidaceae	Faecalibacterium	""	Gene_00322	ref|XP_9412613|	65.1	1.618469470568e-34	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Bacteroidia	Bifidobacteriales	Bifidobacteriaceae	Faecalibacterium	Bacteroides_fragilis	Gene_00330	ref|XP_7996189|	85.6	1.24755538270728e-22	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Gammaproteobacteria	Bifidobacteriales	Ruminococcaceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_00333	ref|XP_2062976|	92.5	1.22360748664512e-33	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Bacteroidia	Verrucomicrobiales	Enterobacteriaceae	Bacteroides	Bifidobacterium_longum	Gene_00339	ref|XP_6152691|	83.9	2.30333007589389e-41	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Gammaproteobacteria	Enterobacterales	Enterobacteriaceae	Escherichia	Bifidobacterium_longum	Gene_00353	ref|XP_5858495|	74.7	2.40446520647864e-44	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Gammaproteobacteria	Bacteroidales	""	Escherichia	Faecalibacterium_prausnitzii	Gene_00366	ref|XP_3012305|	91.4	1.96576905426643e-42	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Verrucomicrobiae	Verrucomicrobiales	""	Faecalibacterium	Bacteroides_fragilis	Gene_00370	ref|XP_6825809|	79.4	1.7246505752138e-19	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	""	Bacteroidales	Enterobacteriaceae	""	Akkermansia_muciniphila	Gene_00392	ref|XP_9138065|	70.7	2.82867586223658e-34	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Bacteroidia	Verrucomicrobiales	Enterobacteriaceae	Akkermansia	Bacteroides_fragilis	Gene_00394	ref|XP_5000658|	69	8.98669521803325e-39	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Clostridia	Clostridiales	Ruminococcaceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_00396	ref|XP_4271526|	83.8	1.21037730140272e-48	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Clostridia	""	Enterobacteriaceae	Bifidobacterium	Escherichia_coli	Gene_00398	ref|XP_5596766|	72.3	1.02092325762972e-35	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Actinobacteria	Clostridiales	Ruminococcaceae	Akkermansia	Bifidobacterium_longum	Gene_00411	ref|XP_6550251|	78.3	6.9839337343298e-32	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Bacteroidia	""	Bifidobacteriaceae	Faecalibacterium	Escherichia_coli	Gene_00412	ref|XP_7840190|	85.9	3.83263687269898e-30	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	""	Verrucomicrobiales	Bacteroidaceae	Bifidobacterium	Bifidobacterium_longum	Gene_00433	ref|XP_9891183|	70.4	8.25074165509295e-24	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	""	Bacteroidales	Ruminococcaceae	Bifidobacterium	Bifidobacterium_longum	Gene_00445	ref|XP_4671588|	92.7	2.204955255082e-38	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Clostridia	Verrucomicrobiales	Bacteroidaceae	""	Bifidobacterium_longum	Gene_00479	ref|XP_8204933|	74.7	1.55636977152271e-48	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Bacteroidia	Enterobacterales	Lachnospiraceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_00480	ref|XP_2381586|	87.4	1.32631283894377e-06	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Actinobacteria	Enterobacterales	""	Akkermansia	Bifidobacterium_longum	Gene_00484	ref|XP_4733092|	98.4	1.02894179406828e-25	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	""	Bacteroidales	Ruminococcaceae	Faecalibacterium	Escherichia_coli	Gene_00485	ref|XP_3956565|	80.9	9.51209035687661e-30	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Actinobacteria	Clostridiales	Enterobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00493	ref|XP_1512784|	71	7.91084498313581e-10	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Bacteroidia	Clostridiales	Bifidobacteriaceae	""	Escherichia_coli	Gene_00494	ref|XP_6361698|	65.7	2.29589076097732e-07	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Actinobacteria	Bacteroidales	Ruminococcaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_00503	ref|XP_9129811|	69.6	1.06829760738869e-45	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Bacteroidia	""	Enterobacteriaceae	Escherichia	Akkermansia_muciniphila	Gene_00519	ref|XP_1714923|	74.7	4.29234939927833e-49	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Actinobacteria	""	Enterobacteriaceae	Escherichia	""	Gene_00523	ref|XP_3076298|	84.2	2.00033361034861e-29	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Actinobacteria	""	Bifidobacteriaceae	Bifidobacterium	Bacteroides_fragilis	Gene_00525	ref|XP_9390410|	98.7	6.93264044195853e-44	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Verrucomicrobiae	""	""	Faecalibacterium	Bifidobacterium_longum	Gene_00528	ref|XP_3951136|	93.3	3.57453578163747e-34	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Bacteroidia	""	""	Faecalibacterium	Escherichia_coli	Gene_00532	ref|XP_7550624|	99	1.0464819021968e-31	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Actinobacteria	Verrucomicrobiales	Bifidobacteriaceae	Bacteroides	""	Gene_00542	ref|XP_4199819|	87	1.96818587783667e-31	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	""	Clostridiales	Ruminococcaceae	Bacteroides	Escherichia_coli	Gene_00543	ref|XP_3591143|	66.5	1.40521774479265e-44	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Gammaproteobacteria	Clostridiales	Lachnospiraceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_00586	ref|XP_6439297|	65.7	5.06408228333083e-37	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Actinobacteria	Bacteroidales	Bacteroidaceae	Faecalibacterium	Bifidobacterium_longum	Gene_00587	ref|XP_5777998|	97.2	7.8531896844903e-24	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Actinobacteria	Clostridiales	Bacteroidaceae	Bacteroides	Bacteroides_fragilis	Gene_00589	ref|XP_8197987|	68.3	1.06432750090514e-09	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Gammaproteobacteria	Enterobacterales	""	Faecalibacterium	Bacteroides_fragilis	Gene_00590	ref|XP_4198159|	85.3	6.36044415820177e-25	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Actinobacteria	Verrucomicrobiales	Enterobacteriaceae	Bacteroides	Akkermansia_muciniphila	Gene_00597	ref|XP_8879302|	99	3.08838110106587e-10	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Actinobacteria	Clostridiales	Lachnospiraceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_00607	ref|XP_8874707|	77.4	1.08842250801318e-45	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Bacteroidia	Enterobacterales	Lachnospiraceae	Bacteroides	Bifidobacterium_longum	Gene_00608	ref|XP_3762778|	93.4	1.92287409848155e-22	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Gammaproteobacteria	Clostridiales	Bifidobacteriaceae	Akkermansia	Bacteroides_fragilis	Gene_00613	ref|XP_9491370|	81.1	8.95284496630978e-37	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Verrucomicrobiae	""	Ruminococcaceae	""	Bacteroides_fragilis	Gene_00615	ref|XP_4588052|	70.3	1.12178648350279e-49	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Actinobacteria	Enterobacterales	Bifidobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_00627	ref|XP_2597813|	82.7	1.139209131118e-23	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	""	Bifidobacteriales	Enterobacteriaceae	Bifidobacterium	""	Gene_00630	ref|XP_1599736|	78.7	6.96941128542726e-34	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Bacteroidia	Enterobacterales	Bifidobacteriaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_00633	ref|XP_9098403|	99.2	1.59569857809051e-23	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	""	Enterobacterales	""	Akkermansia	Faecalibacterium_prausnitzii	Gene_00648	ref|XP_3162477|	72.2	2.50360285487472e-27	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	""	Enterobacterales	Ruminococcaceae	""	Escherichia_coli	Gene_00651	ref|XP_9952935|	95.4	1.32765609928692e-25	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Verrucomicrobiae	Clostridiales	Ruminococcaceae	""	Escherichia_coli	Gene_00653	ref|XP_1147984|	79.7	1.82103274601588e-36	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Actinobacteria	Verrucomicrobiales	Ruminococcaceae	Bifidobacterium	Bacteroides_fragilis	Gene_00662	ref|XP_5854775|	63.6	1.96545730117023e-17	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Actinobacteria	""	Bacteroidaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00664	ref|XP_1548734|	85.2	2.85764584417672e-39	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Verrucomicrobiales	Lachnospiraceae	Bacteroides	""	Gene_00674	ref|XP_3084107|	85.2	1.83941370289097e-32	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Bacteroidia	Verrucomicrobiales	Enterobacteriaceae	Akkermansia	Bacteroides_fragilis	Gene_00678	ref|XP_8082461|	66.3	5.00631798875272e-06	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Actinobacteria	Bifidobacteriales	Bifidobacteriaceae	Escherichia	Escherichia_coli	Gene_00689	ref|XP_2160648|	70.6	4.48319313705733e-13	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Gammaproteobacteria	""	Lachnospiraceae	Bifidobacterium	""	Gene_00690	ref|XP_2361762|	68.5	2.76981508076357e-31	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Bacteroidia	Bacteroidales	Ruminococcaceae	""	Bacteroides_fragilis	Gene_00698	ref|XP_2528934|	68.1	5.71189913048468e-14	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Gammaproteobacteria	""	Bifidobacteriaceae	Bacteroides	""	Gene_00706	ref|XP_9032245|	77.8	5.96186476274498e-14	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Actinobacteria	Bifidobacteriales	Bacteroidaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_00714	ref|XP_2953161|	88.2	2.49977892505408e-14	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Bacteroidia	Clostridiales	Bacteroidaceae	Faecalibacterium	Bifidobacterium_longum	Gene_00722	ref|XP_2342355|	66.8	4.33224304608753e-50	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Bacteroidia	Bifidobacteriales	Lachnospiraceae	Akkermansia	Akkermansia_muciniphila	Gene_00737	ref|XP_3569375|	93.5	7.89292717924486e-29	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Verrucomicrobiae	Bacteroidales	Ruminococcaceae	Bifidobacterium	Akkermansia_muciniphila	Gene_00752	ref|XP_2160413|	70.9	2.70943576982981e-22	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	""	Bacteroidales	Lachnospiraceae	""	Akkermansia_muciniphila	Gene_00757	ref|XP_6982542|	81.7	5.36879302610003e-37	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Bacteroidia	Bifidobacteriales	""	Escherichia	Faecalibacterium_prausnitzii	Gene_00765	ref|XP_7979744|	73.7	5.8398040668473e-22	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Actinobacteria	Bifidobacteriales	Bacteroidaceae	Akkermansia	Escherichia_coli	Gene_00780	ref|XP_1965540|	73	8.73839632441384e-21	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Bacteroidia	Clostridiales	Bifidobacteriaceae	Escherichia	""	Gene_00788	ref|XP_3558265|	72.7	3.37322009051139e-14	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Verrucomicrobiae	Enterobacterales	Lachnospiraceae	""	Bifidobacterium_longum	Gene_00801	ref|XP_8846360|	73.2	1.72667579265562e-35	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Gammaproteobacteria	""	Enterobacteriaceae	Bifidobacterium	Escherichia_coli	Gene_00803	ref|XP_9677072|	93.6	2.24902669396348e-14	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Bacteroidia	Bifidobacteriales	""	""	""	Gene_00804	ref|XP_3161036|	97.6	2.47328954409195e-23	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Gammaproteobacteria	Verrucomicrobiales	Bifidobacteriaceae	Escherichia	""	Gene_00806	ref|XP_7881387|	76.2	1.5544406031531e-36	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Bacteroidia	Bacteroidales	Ruminococcaceae	""	Bifidobacterium_longum	Gene_00817	ref|XP_6873231|	89.3	7.43824317473068e-14	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Actinobacteria	Clostridiales	Ruminococcaceae	Bacteroides	Escherichia_coli	Gene_00819	ref|XP_7276431|	63.4	2.46848035840859e-14	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Gammaproteobacteria	Verrucomicrobiales	Lachnospiraceae	Faecalibacterium	""	Gene_00822	ref|XP_6404927|	76.2	7.04198897233795e-25	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Verrucomicrobiae	""	Bacteroidaceae	Akkermansia	Bifidobacterium_longum	Gene_00828	ref|XP_2168823|	71.7	2.64553171487923e-28	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Actinobacteria	Clostridiales	""	Escherichia	Bacteroides_fragilis	Gene_00832	ref|XP_8081261|	84.2	1.48914795376955e-46	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Bacteroidia	Enterobacterales	Lachnospiraceae	Escherichia	Akkermansia_muciniphila	Gene_00836	ref|XP_6737060|	85	1.23134269628202e-31	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Gammaproteobacteria	Clostridiales	""	Bifidobacterium	""	Gene_00860	ref|XP_3130928|	87.3	1.24633381762967e-06	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Bacteroidia	Bifidobacteriales	Bifidobacteriaceae	Akkermansia	Escherichia_coli	Gene_00870	ref|XP_6459488|	68.1	1.20124830525361e-20	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Actinobacteria	Verrucomicrobiales	Bacteroidaceae	Escherichia	Bifidobacterium_longum	Gene_00878	ref|XP_5088123|	62.4	1.128936027548e-47	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	""	Clostridiales	Ruminococcaceae	Bacteroides	Bifidobacterium_longum	Gene_00892	ref|XP_8623008|	73.5	2.57164498613658e-46	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Bacteroidales	Lachnospiraceae	Bifidobacterium	Akkermansia_muciniphila	Gene_00900	ref|XP_9593742|	67.3	1.28483523512963e-27	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Clostridia	Verrucomicrobiales	Enterobacteriaceae	Bifidobacterium	Bacteroides_fragilis	Gene_00911	ref|XP_1141839|	71.4	3.38046250373135e-09	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Bacteroidia	Clostridiales	""	""	Faecalibacterium_prausnitzii	Gene_00912	ref|XP_2472053|	98.9	4.32746842160217e-10	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Clostridia	""	""	Bifidobacterium	""	Gene_00917	ref|XP_3923867|	65	1.61550137635709e-30	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Verrucomicrobiae	Bacteroidales	""	Akkermansia	Escherichia_coli	Gene_00925	ref|XP_2404132|	83.5	1.20846260469842e-28	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Actinobacteria	Clostridiales	""	Bifidobacterium	Bifidobacterium_longum	Gene_00932	ref|XP_4570674|	66.3	1.22410976139508e-09	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	""	Clostridiales	""	Escherichia	Akkermansia_muciniphila	Gene_00936	ref|XP_8765044|	92.5	4.35697568878245e-38	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Bacteroidia	""	""	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_00953	ref|XP_8878212|	79	4.67397282078096e-18	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Clostridia	Bacteroidales	Enterobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00958	ref|XP_2375747|	80	8.85702304932088e-18	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Clostridia	Verrucomicrobiales	Bacteroidaceae	Bifidobacterium	Akkermansia_muciniphila	Gene_00985	ref|XP_8329758|	71.1	2.80375835882653e-19	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Bacteroidia	""	Lachnospiraceae	Akkermansia	""	Gene_00994	ref|XP_9917644|	87.1	2.8976452441128e-34	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Clostridia	Enterobacterales	Bifidobacteriaceae	Bacteroides	Bacteroides_fragilis	Gene_01001	ref|XP_5438774|	94	1.87047469332605e-20	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Bacteroidia	Verrucomicrobiales	Bifidobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01008	ref|XP_4017402|	92	6.52892621487639e-18	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Verrucomicrobiae	Bacteroidales	Bifidobacteriaceae	Akkermansia	""	Gene_01027	ref|XP_3845642|	79.8	1.04353292619759e-23	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Actinobacteria	Verrucomicrobiales	Bifidobacteriaceae	Bacteroides	Bacteroides_fragilis	Gene_01036	ref|XP_3244822|	82.6	2.14013506363025e-47	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Clostridia	Enterobacterales	Bifidobacteriaceae	Akkermansia	""	Gene_01080	ref|XP_3402313|	90.3	1.98159864251065e-46	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Bacteroidia	Clostridiales	Bifidobacteriaceae	Faecalibacterium	Bifidobacterium_longum	Gene_01120	ref|XP_8578326|	98.4	4.56844588611025e-21	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Verrucomicrobiae	""	Bacteroidaceae	Bifidobacterium	Escherichia_coli	Gene_01132	ref|XP_4540277|	82.8	2.21256242096605e-25	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Clostridia	Bacteroidales	Bacteroidaceae	Akkermansia	Bacteroides_fragilis	Gene_01149	ref|XP_3657784|	86	1.37212171158297e-50	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Bacteroidia	Bacteroidales	""	""	Akkermansia_muciniphila	Gene_01158	ref|XP_8138966|	79.6	7.96972364291067e-30	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Bacteroidia	Clostridiales	Enterobacteriaceae	Bifidobacterium	Escherichia_coli	Gene_01174	ref|XP_7749102|	95.5	9.11569526389634e-45	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Gammaproteobacteria	""	""	Faecalibacterium	Akkermansia_muciniphila	Gene_01189	ref|XP_9957037|	92.6	6.70103264156129e-07	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	""	Bacteroidales	Enterobacteriaceae	Bifidobacterium	Akkermansia_muciniphila	Gene_01192	ref|XP_4562696|	67.9	4.00626915341678e-27	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Bacteroidia	Verrucomicrobiales	Enterobacteriaceae	Akkermansia	Escherichia_coli	Gene_01203	ref|XP_9564013|	68.2	1.04383010407184e-08	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Bacteroidia	Bacteroidales	Enterobacteriaceae	Bacteroides	""	Gene_01205	ref|XP_8274804|	80.1	2.53954384088975e-27	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Gammaproteobacteria	Bacteroidales	Enterobacteriaceae	Akkermansia	Bifidobacterium_longum	Gene_01212	ref|XP_8965181|	83.6	2.32898693419513e-26	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Clostridia	Clostridiales	Bacteroidaceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_01216	ref|XP_8921063|	77.2	8.78522415802568e-49	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	""	Clostridiales	Enterobacteriaceae	""	Faecalibacterium_prausnitzii	Gene_01243	ref|XP_9090130|	76.1	2.70794692529557e-27	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Clostridia	Verrucomicrobiales	Enterobacteriaceae	Faecalibacterium	Bifidobacterium_longum	Gene_01250	ref|XP_4796262|	90.7	6.20051845975747e-25	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Actinobacteria	Verrucomicrobiales	Lachnospiraceae	Bifidobacterium	Bacteroides_fragilis	Gene_01258	ref|XP_7332292|	66.3	2.31296479742566e-39	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Gammaproteobacteria	Enterobacterales	Bacteroidaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01265	ref|XP_3308855|	86	6.93909752269014e-43	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Bacteroidia	Enterobacterales	Bacteroidaceae	Bacteroides	""	Gene_01269	ref|XP_5953433|	78.3	1.01996649246228e-35	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Gammaproteobacteria	Enterobacterales	Bifidobacteriaceae	Escherichia	""	Gene_01272	ref|XP_5097379|	79.7	2.13406613382611e-07	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Actinobacteria	Enterobacterales	Bifidobacteriaceae	Akkermansia	""	Gene_01277	ref|XP_7185749|	82.3	2.56688111681408e-49	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Actinobacteria	""	Lachnospiraceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01300	ref|XP_3770532|	85.4	1.28247755570186e-08	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	""	Clostridiales	""	Bifidobacterium	Akkermansia_muciniphila	Gene_01304	ref|XP_7658143|	94.8	5.35489854831781e-49	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	""	""	Bacteroidaceae	Escherichia	Bacteroides_fragilis	Gene_01306	ref|XP_2351364|	99.7	4.10317548124926e-44	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Actinobacteria	""	Bacteroidaceae	""	Escherichia_coli	Gene_01312	ref|XP_5632797|	96.8	2.90891786354242e-39	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Bacteroidia	Enterobacterales	Bacteroidaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01319	ref|XP_2281604|	87.2	6.842742367489e-36	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Gammaproteobacteria	Verrucomicrobiales	Ruminococcaceae	Akkermansia	Bacteroides_fragilis	Gene_01330	ref|XP_4241200|	88.7	1.24144021361977e-39	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Verrucomicrobiales	Bifidobacteriaceae	""	Bacteroides_fragilis	Gene_01341	ref|XP_8324594|	63.8	9.55664917399175e-08	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Bacteroidia	Bacteroidales	""	Akkermansia	Escherichia_coli	Gene_01383	ref|XP_9361674|	74	2.15836890322978e-48	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	""	""	Bifidobacteriaceae	Akkermansia	Bacteroides_fragilis	Gene_01398	ref|XP_8396223|	66.4	2.37049092363636e-16	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Actinobacteria	""	Lachnospiraceae	Bacteroides	Bacteroides_fragilis	Gene_01407	ref|XP_8998591|	95.1	6.31035270171724e-27	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Clostridia	Bifidobacteriales	Bifidobacteriaceae	Escherichia	Akkermansia_muciniphila	Gene_01432	ref|XP_6975720|	75.8	1.92081486205822e-38	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Actinobacteria	Enterobacterales	Bifidobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01436	ref|XP_8387519|	74.4	1.26135929014117e-47	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Gammaproteobacteria	Bifidobacteriales	Bacteroidaceae	Akkermansia	Akkermansia_muciniphila	Gene_01441	ref|XP_2461463|	85.4	5.78852700905546e-21	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Clostridia	Clostridiales	Lachnospiraceae	Bifidobacterium	Escherichia_coli	Gene_01448	ref|XP_6512211|	77.3	1.74507358575245e-41	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	""	Bacteroidales	Bifidobacteriaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01454	ref|XP_4707201|	87.2	1.22464670011547e-29	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Clostridia	Verrucomicrobiales	Bifidobacteriaceae	""	""	Gene_01472	ref|XP_5710041|	63.9	6.97330309072529e-24	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Verrucomicrobiae	Clostridiales	Enterobacteriaceae	Escherichia	""	Gene_01475	ref|XP_2324019|	63.8	1.20516722501403e-41	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	""	Clostridiales	Bifidobacteriaceae	Bifidobacterium	Akkermansia_muciniphila	Gene_01480	ref|XP_5246928|	79.6	2.34458776436422e-50	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Bacteroidia	Verrucomicrobiales	Bifidobacteriaceae	Akkermansia	Akkermansia_muciniphila	Gene_01518	ref|XP_9597333|	87.7	3.73027886156397e-27	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Bifidobacteriales	Lachnospiraceae	Escherichia	Escherichia_coli	Gene_01521	ref|XP_5333748|	84.8	1.61772723083229e-24	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Actinobacteria	Clostridiales	Bifidobacteriaceae	Akkermansia	""	Gene_01538	ref|XP_2965614|	99.2	5.73073012098151e-37	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Verrucomicrobiae	Clostridiales	Bifidobacteriaceae	Bacteroides	Bifidobacterium_longum	Gene_01540	ref|XP_3089660|	77.4	8.94757944422059e-24	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Bacteroidia	Bacteroidales	Enterobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01550	ref|XP_3188593|	98.9	1.12849829216847e-35	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Verrucomicrobiae	Bacteroidales	Bacteroidaceae	Escherichia	Bacteroides_fragilis	Gene_01552	ref|XP_6480138|	84.3	8.78852928845154e-38	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Actinobacteria	""	""	Faecalibacterium	Bifidobacterium_longum	Gene_01554	ref|XP_1540581|	96.3	2.13519767099267e-25	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Gammaproteobacteria	""	Lachnospiraceae	""	Escherichia_coli	Gene_01587	ref|XP_4825114|	69	2.12470827095063e-41	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	""	Clostridiales	Bifidobacteriaceae	Bacteroides	Akkermansia_muciniphila	Gene_01594	ref|XP_5796777|	73.1	1.23400248051279e-19	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	""	""	Lachnospiraceae	Bifidobacterium	Bifidobacterium_longum	Gene_01600	ref|XP_9930630|	72.9	7.10948935473994e-45	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	""	Bifidobacteriales	Bifidobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01616	ref|XP_1834943|	66.1	1.31263877221016e-41	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Gammaproteobacteria	""	Enterobacteriaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_01625	ref|XP_3304705|	76	1.56342338196581e-42	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	""	Enterobacterales	Bacteroidaceae	Faecalibacterium	Escherichia_coli	Gene_01627	ref|XP_3077513|	60.1	4.27888584618958e-11	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Clostridia	Clostridiales	""	Escherichia	Akkermansia_muciniphila	Gene_01633	ref|XP_2400619|	80.2	6.11280436001385e-34	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Gammaproteobacteria	Clostridiales	Enterobacteriaceae	Faecalibacterium	Escherichia_coli	Gene_01637	ref|XP_9088522|	73.1	9.47150957232171e-22	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Bacteroidia	Verrucomicrobiales	Enterobacteriaceae	Bifidobacterium	Escherichia_coli	Gene_01639	ref|XP_5205756|	90.9	3.68419258203457e-44	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Verrucomicrobiae	Clostridiales	""	Bifidobacterium	Bifidobacterium_longum	Gene_01642	ref|XP_5816126|	70.4	1.21786691444243e-30	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Clostridia	Clostridiales	""	Bacteroides	Bacteroides_fragilis	Gene_01653	ref|XP_5541278|	97.6	1.0720790916181e-35	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Bacteroidia	Clostridiales	Enterobacteriaceae	Bacteroides	Bifidobacterium_longum	Gene_01664	ref|XP_5235162|	75.1	6.41816507267431e-36	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Actinobacteria	""	Ruminococcaceae	Bacteroides	Bifidobacterium_longum	Gene_01668	ref|XP_9875489|	95.8	9.53027885648998e-17	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Bacteroidia	Clostridiales	Bacteroidaceae	Akkermansia	Bifidobacterium_longum	Gene_01682	ref|XP_2892507|	60.9	6.12915970368021e-41	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Bacteroidia	Verrucomicrobiales	Ruminococcaceae	Bifidobacterium	Akkermansia_muciniphila	Gene_01702	ref|XP_6246766|	84	2.81244913875535e-27	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Gammaproteobacteria	Bifidobacteriales	Lachnospiraceae	""	Akkermansia_muciniphila	Gene_01716	ref|XP_6595156|	82.9	4.21653941661963e-38	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Clostridia	Bacteroidales	""	""	Bifidobacterium_longum	Gene_01718	ref|XP_3517808|	91	1.80188563642007e-31	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Actinobacteria	""	""	Escherichia	Bacteroides_fragilis	Gene_01746	ref|XP_8362641|	92.7	3.85318580735562e-40	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Actinobacteria	Verrucomicrobiales	Ruminococcaceae	Bifidobacterium	Bacteroides_fragilis	Gene_01761	ref|XP_9376756|	63.2	8.93222020196367e-13	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	Bacteroidia	Verrucomicrobiales	Bacteroidaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_01764	ref|XP_9049567|	72.6	3.02644714707171e-10	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Verrucomicrobiae	Bifidobacteriales	""	Faecalibacterium	Bifidobacterium_longum	Gene_01811	ref|XP_4599585|	75.9	3.54837607367227e-15	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Actinobacteria	Verrucomicrobiales	Ruminococcaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01819	ref|XP_6265786|	96.7	2.75162912637553e-40	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Actinobacteria	Verrucomicrobiales	Lachnospiraceae	Bifidobacterium	Bifidobacterium_longum	Gene_01821	ref|XP_6425599|	90.3	5.0914421395048e-34	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Actinobacteria	""	Bacteroidales	Enterobacteriaceae	Escherichia	Bifidobacterium_longum	Gene_01828	ref|XP_5638558|	97.8	7.85220440135839e-46	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	""	Clostridiales	Lachnospiraceae	""	Akkermansia_muciniphila	Gene_01841	ref|XP_5030454|	82.2	1.89219457795919e-21	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Verrucomicrobiae	Enterobacterales	""	""	Escherichia_coli	Gene_01847	ref|XP_7005216|	66.1	7.37664160841068e-30	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	""	Enterobacterales	Enterobacteriaceae	""	Faecalibacterium_prausnitzii	Gene_01874	ref|XP_9056053|	61.2	1.86618669693942e-37	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Proteobacteria	Actinobacteria	Enterobacterales	Bacteroidaceae	Escherichia	Bacteroides_fragilis	Gene_01906	ref|XP_3848923|	96.1	3.21512062248886e-27	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Clostridia	Enterobacterales	Bifidobacteriaceae	Escherichia	""	Gene_01909	ref|XP_3492802|	76.6	6.03221135571541e-42	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Bacteroidia	Bacteroidales	Ruminococcaceae	Akkermansia	""	Gene_01912	ref|XP_4064441|	87.6	5.53524421386512e-35	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	Verrucomicrobiae	Bacteroidales	Lachnospiraceae	Bacteroides	Akkermansia_muciniphila	Gene_01922	ref|XP_9078395|	62.7	1.21354636683188e-44	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	""	Enterobacterales	Bacteroidaceae	""	Akkermansia_muciniphila	Gene_01929	ref|XP_9328614|	66.5	3.97841869108748e-07	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Actinobacteria	Enterobacterales	""	Akkermansia	Bifidobacterium_longum	Gene_01940	ref|XP_2069834|	79	1.77905047163572e-29	non-coding RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	""	Bacteroidales	Lachnospiraceae	Faecalibacterium	""	Gene_01941	ref|XP_1481930|	60.2	1.3907522987748e-43	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Bacteroidetes	""	""	Ruminococcaceae	Bifidobacterium	Bacteroides_fragilis	Gene_01960	ref|XP_1309316|	71.2	9.27089829924183e-35	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	""	Verrucomicrobiales	Enterobacteriaceae	Escherichia	""	Gene_01965	ref|XP_7962164|	98.6	3.54932372709337e-13	tRNA fragment	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Firmicutes	Gammaproteobacteria	Verrucomicrobiales	""	Bifidobacterium	Bacteroides_fragilis	Gene_01974	ref|XP_8941123|	70.7	1.28837804559259e-27	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Bacteroidia	Verrucomicrobiales	Lachnospiraceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01980	ref|XP_8674482|	79.1	1.6675821983241e-12	riboswitch	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	""	Bacteroidia	Verrucomicrobiales	Enterobacteriaceae	Escherichia	Escherichia_coli	Gene_01986	ref|XP_1353359|	63.9	3.47649500816731e-08	small regulatory RNA	TRUE	FALSE	FALSE	FALSE	3
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Verrucomicrobiales	""	""	""	Gene_00002	ref|XP_1488770|	88.6	1.21517351255504e-42	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Bifidobacteriales	Bacteroidaceae	Escherichia	Bacteroides_fragilis	Gene_00008	ref|XP_2748935|	93.1	2.02934265681612e-29	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Verrucomicrobiales	Bifidobacteriaceae	""	""	Gene_00009	ref|XP_5597849|	99.9	5.0308882300168e-06	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	""	""	""	Bacteroides	Akkermansia_muciniphila	Gene_00011	ref|XP_8716296|	94.9	3.78664249882729e-48	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Bifidobacteriales	Bifidobacteriaceae	Bifidobacterium	Bifidobacterium_longum	Gene_00013	ref|XP_4979919|	87.1	6.7740998413598e-31	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Enterobacterales	Ruminococcaceae	Escherichia	Akkermansia_muciniphila	Gene_00014	ref|XP_1054088|	66.4	2.30865100084932e-48	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Bacteroidia	Verrucomicrobiales	Lachnospiraceae	Bacteroides	""	Gene_00018	ref|XP_6804923|	91.4	5.03633553501438e-37	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	""	Ruminococcaceae	Escherichia	Bifidobacterium_longum	Gene_00019	ref|XP_1506003|	99.5	3.98476389844451e-06	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Clostridiales	Bifidobacteriaceae	Bifidobacterium	Akkermansia_muciniphila	Gene_00021	ref|XP_2327595|	94.1	3.90310043945047e-37	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Clostridiales	Ruminococcaceae	Faecalibacterium	Bacteroides_fragilis	Gene_00027	ref|XP_3508216|	96.4	5.40710461225301e-25	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Gammaproteobacteria	Bifidobacteriales	Bifidobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00036	ref|XP_3093430|	76.2	1.88865262835366e-44	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	Enterobacterales	Lachnospiraceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_00039	ref|XP_7189224|	88.9	3.34340581075136e-41	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	""	Enterobacterales	Enterobacteriaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_00041	ref|XP_7473791|	81.7	9.69628465578806e-11	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Verrucomicrobiae	Bacteroidales	""	""	Bifidobacterium_longum	Gene_00048	ref|XP_6910382|	85.1	2.02654031912854e-36	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	""	Enterobacterales	Bacteroidaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00049	ref|XP_6553293|	68.3	1.19281465129408e-10	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	""	Bifidobacteriaceae	Bacteroides	Akkermansia_muciniphila	Gene_00060	ref|XP_5180992|	84	6.68126572378364e-27	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	Verrucomicrobiales	Enterobacteriaceae	Bacteroides	""	Gene_00064	ref|XP_6668807|	63.3	4.51125034297387e-33	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Gammaproteobacteria	""	Bifidobacteriaceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_00071	ref|XP_5522947|	82.9	1.61600276365056e-44	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Bifidobacteriales	""	Akkermansia	""	Gene_00077	ref|XP_1234506|	93.6	4.0991973311401e-22	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	""	Verrucomicrobiales	Enterobacteriaceae	Bifidobacterium	""	Gene_00080	ref|XP_4337852|	75.9	9.57774129845956e-13	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Clostridiales	""	Faecalibacterium	Bifidobacterium_longum	Gene_00084	ref|XP_3211238|	64	2.54995248123396e-25	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Clostridiales	Enterobacteriaceae	""	Faecalibacterium_prausnitzii	Gene_00086	ref|XP_2927398|	90.9	8.81761800071076e-22	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Enterobacterales	Bifidobacteriaceae	Faecalibacterium	Bifidobacterium_longum	Gene_00087	ref|XP_2765793|	64.3	1.46293622923828e-34	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	""	Enterobacterales	Enterobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_00088	ref|XP_6582032|	70.3	1.73395215580358e-10	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Clostridiales	Lachnospiraceae	""	Faecalibacterium_prausnitzii	Gene_00090	ref|XP_1091974|	74	2.45756025427068e-14	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Verrucomicrobiales	Ruminococcaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_00099	ref|XP_8216343|	72.6	6.48796488427109e-13	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Clostridiales	Bifidobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_00104	ref|XP_1418018|	95.6	2.0587554808544e-34	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Enterobacterales	Enterobacteriaceae	Akkermansia	Bifidobacterium_longum	Gene_00120	ref|XP_4352873|	64.7	1.56582569441065e-45	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	""	""	Bifidobacteriaceae	Bacteroides	Escherichia_coli	Gene_00128	ref|XP_9911121|	70.8	5.76631519045461e-47	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Gammaproteobacteria	""	Bacteroidaceae	Bacteroides	Akkermansia_muciniphila	Gene_00131	ref|XP_6116438|	72.5	7.7627011771083e-18	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Bifidobacteriales	Bifidobacteriaceae	Faecalibacterium	Bifidobacterium_longum	Gene_00136	ref|XP_4945442|	87.7	3.26204404017666e-39	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Bifidobacteriales	Ruminococcaceae	Faecalibacterium	Escherichia_coli	Gene_00137	ref|XP_1045246|	86.7	8.38547438345746e-21	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Verrucomicrobiae	Clostridiales	""	Bifidobacterium	Bifidobacterium_longum	Gene_00138	ref|XP_1987041|	83.4	3.13185759601798e-09	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Bacteroidales	""	Bifidobacterium	Akkermansia_muciniphila	Gene_00142	ref|XP_3995613|	76.7	1.12328445573764e-36	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Enterobacterales	Ruminococcaceae	Escherichia	Bacteroides_fragilis	Gene_00152	ref|XP_5152805|	66.7	1.96656929754524e-43	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Actinobacteria	Verrucomicrobiales	Bacteroidaceae	Escherichia	Escherichia_coli	Gene_00154	ref|XP_8560536|	97.7	1.49615838549375e-15	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Enterobacterales	Enterobacteriaceae	""	Escherichia_coli	Gene_00163	ref|XP_6744403|	67.1	2.32178128342377e-10	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Clostridiales	Ruminococcaceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_00169	ref|XP_9175802|	98.9	9.892081830383e-33	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	""	Clostridiales	Bifidobacteriaceae	Escherichia	Akkermansia_muciniphila	Gene_00171	ref|XP_6866966|	63.2	7.15477043573836e-24	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	""	Enterobacterales	Lachnospiraceae	Faecalibacterium	Bifidobacterium_longum	Gene_00172	ref|XP_8311473|	71.9	1.40518251912575e-25	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Actinobacteria	Enterobacterales	Ruminococcaceae	Bifidobacterium	Escherichia_coli	Gene_00175	ref|XP_1473599|	74.2	1.87139588851775e-26	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	""	Bacteroidales	Ruminococcaceae	Bifidobacterium	Akkermansia_muciniphila	Gene_00176	ref|XP_3228577|	87.1	5.43503522612262e-41	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Clostridia	Enterobacterales	Lachnospiraceae	Bacteroides	""	Gene_00179	ref|XP_4274416|	65.9	8.13154418395511e-36	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Bifidobacteriales	Lachnospiraceae	Faecalibacterium	Akkermansia_muciniphila	Gene_00182	ref|XP_7181423|	88.4	6.04537252503547e-06	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Enterobacterales	Enterobacteriaceae	Escherichia	Bacteroides_fragilis	Gene_00185	ref|XP_8380664|	69.6	1.35853827021243e-35	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	""	Bifidobacteriales	Bifidobacteriaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_00186	ref|XP_3757540|	80.7	9.69954079255101e-26	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Enterobacterales	Lachnospiraceae	Bifidobacterium	Bacteroides_fragilis	Gene_00189	ref|XP_8832454|	80.6	2.32358755316902e-43	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Gammaproteobacteria	Bacteroidales	Enterobacteriaceae	Bacteroides	Bacteroides_fragilis	Gene_00192	ref|XP_1630722|	77.9	7.37140070172157e-27	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Verrucomicrobiales	Lachnospiraceae	Escherichia	Bacteroides_fragilis	Gene_00198	ref|XP_9662141|	63	2.42728877108694e-19	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Clostridia	""	Enterobacteriaceae	""	Escherichia_coli	Gene_00204	ref|XP_1736291|	61.7	8.64996093771109e-19	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	""	Enterobacterales	""	""	Bacteroides_fragilis	Gene_00207	ref|XP_6863589|	61.2	1.00257695102381e-34	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Bifidobacteriales	Bifidobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00220	ref|XP_2070560|	78.3	5.73631836223669e-23	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Clostridiales	Lachnospiraceae	Akkermansia	""	Gene_00224	ref|XP_2335128|	88.7	2.69321854441228e-09	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Bacteroidales	Lachnospiraceae	Faecalibacterium	""	Gene_00225	ref|XP_2276747|	67.8	1.45282437076259e-15	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Bifidobacteriales	Enterobacteriaceae	""	Bacteroides_fragilis	Gene_00228	ref|XP_6697206|	74.7	5.71643798814159e-27	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Verrucomicrobiales	Enterobacteriaceae	Bacteroides	Escherichia_coli	Gene_00230	ref|XP_9199428|	82.8	3.86722314009274e-10	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Verrucomicrobiales	""	Akkermansia	Escherichia_coli	Gene_00231	ref|XP_4188817|	81.9	2.42599206678153e-34	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Bifidobacteriales	Lachnospiraceae	Bacteroides	Akkermansia_muciniphila	Gene_00243	ref|XP_7739072|	62.8	5.34901261334772e-34	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	""	Bifidobacteriales	Ruminococcaceae	Faecalibacterium	Bacteroides_fragilis	Gene_00245	ref|XP_2416643|	68.6	1.49483080663441e-20	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Bacteroidales	Lachnospiraceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_00251	ref|XP_9889820|	63	1.84950330294325e-19	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Clostridia	Bacteroidales	""	Bifidobacterium	Bifidobacterium_longum	Gene_00253	ref|XP_7871245|	85.7	1.83541442619961e-15	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	""	Bacteroidaceae	Escherichia	Escherichia_coli	Gene_00254	ref|XP_3651159|	92.5	1.21583171864621e-39	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	""	Clostridiales	Ruminococcaceae	Bifidobacterium	""	Gene_00262	ref|XP_3446312|	98.9	3.44843947027467e-36	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Bacteroidales	Bifidobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00266	ref|XP_4121130|	88.7	4.9416858057271e-18	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	Enterobacterales	Lachnospiraceae	Bifidobacterium	Bacteroides_fragilis	Gene_00275	ref|XP_1217552|	65.9	4.10903348159174e-09	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	""	Enterobacterales	""	Bifidobacterium	Escherichia_coli	Gene_00277	ref|XP_6533274|	90.5	3.75163215829371e-39	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Enterobacterales	Lachnospiraceae	Bacteroides	Bacteroides_fragilis	Gene_00283	ref|XP_6929519|	89	4.25980353288858e-07	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Actinobacteria	Bacteroidales	""	""	Akkermansia_muciniphila	Gene_00288	ref|XP_4203872|	98.4	3.52517003886556e-27	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Verrucomicrobiales	Lachnospiraceae	Bacteroides	""	Gene_00292	ref|XP_4177663|	73.8	2.46940356407652e-09	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Bifidobacteriales	Lachnospiraceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_00299	ref|XP_3378426|	95.9	5.04530446432627e-32	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	Bacteroidales	Enterobacteriaceae	Akkermansia	Akkermansia_muciniphila	Gene_00317	ref|XP_2097106|	97.9	7.83296441263992e-39	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	""	""	Escherichia	Faecalibacterium_prausnitzii	Gene_00318	ref|XP_1294834|	91.6	7.54605677536273e-39	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	""	Clostridiales	Bifidobacteriaceae	Bifidobacterium	Bifidobacterium_longum	Gene_00319	ref|XP_1904110|	83.1	4.19138688893973e-10	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Enterobacterales	Bacteroidaceae	Bacteroides	Escherichia_coli	Gene_00321	ref|XP_7573601|	64.9	9.16582475783758e-09	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Bifidobacteriales	Ruminococcaceae	""	Faecalibacterium_prausnitzii	Gene_00326	ref|XP_9542736|	83.3	2.51665806998507e-08	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Bacteroidia	""	Ruminococcaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_00328	ref|XP_1457229|	90.9	1.64328280530663e-31	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	Bacteroidales	""	Faecalibacterium	""	Gene_00329	ref|XP_7042240|	61.1	2.69970556094516e-12	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Bacteroidales	Bacteroidaceae	""	""	Gene_00331	ref|XP_5720463|	98.8	7.95120004043599e-42	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	Clostridiales	Lachnospiraceae	Bacteroides	""	Gene_00341	ref|XP_8903395|	68.1	1.14256152603064e-41	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Enterobacterales	Enterobacteriaceae	Escherichia	Bacteroides_fragilis	Gene_00351	ref|XP_8827075|	89.2	4.38278783883606e-16	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Clostridia	""	Lachnospiraceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_00358	ref|XP_8937209|	60.2	5.00930801945236e-25	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	Enterobacterales	Lachnospiraceae	Bifidobacterium	Akkermansia_muciniphila	Gene_00369	ref|XP_4846457|	96.5	5.42456956280957e-38	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	""	Verrucomicrobiales	Bifidobacteriaceae	""	Akkermansia_muciniphila	Gene_00372	ref|XP_6860575|	66.9	1.74299872799094e-10	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Actinobacteria	Verrucomicrobiales	""	Faecalibacterium	Escherichia_coli	Gene_00376	ref|XP_4863213|	73.9	6.28277995938968e-12	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	""	Bifidobacteriales	Bacteroidaceae	""	Akkermansia_muciniphila	Gene_00377	ref|XP_7799667|	70.7	7.87980924153039e-09	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Clostridia	Verrucomicrobiales	""	Escherichia	Escherichia_coli	Gene_00380	ref|XP_1742514|	69.2	1.95184587318522e-33	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Clostridiales	Ruminococcaceae	Escherichia	Escherichia_coli	Gene_00390	ref|XP_2699023|	66.6	1.47505478758113e-45	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Bifidobacteriales	Bacteroidaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00395	ref|XP_8243550|	80.2	2.62870651261051e-32	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Actinobacteria	Bacteroidales	Ruminococcaceae	Bacteroides	Akkermansia_muciniphila	Gene_00403	ref|XP_8287655|	78.6	4.41545841014704e-21	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Verrucomicrobiales	Enterobacteriaceae	Faecalibacterium	Escherichia_coli	Gene_00404	ref|XP_7486665|	62.4	2.93576750574648e-50	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Enterobacterales	Enterobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_00405	ref|XP_6932495|	85.7	8.43413514754776e-07	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Bacteroidales	Bifidobacteriaceae	""	Faecalibacterium_prausnitzii	Gene_00407	ref|XP_5597973|	68.2	3.61591406881735e-28	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Verrucomicrobiales	Lachnospiraceae	Escherichia	Bacteroides_fragilis	Gene_00421	ref|XP_3649663|	82.7	7.36792083685869e-19	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Bifidobacteriales	Lachnospiraceae	Escherichia	""	Gene_00422	ref|XP_2880381|	85.4	8.15565582546733e-34	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	""	Lachnospiraceae	Akkermansia	Escherichia_coli	Gene_00426	ref|XP_4535358|	89.3	2.02030315091046e-11	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Enterobacterales	""	""	Bifidobacterium_longum	Gene_00428	ref|XP_1289406|	62.4	3.00504730557151e-12	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	Bacteroidales	Enterobacteriaceae	Akkermansia	Akkermansia_muciniphila	Gene_00436	ref|XP_9695196|	79.9	3.18145667725967e-36	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Bifidobacteriales	""	Escherichia	Bacteroides_fragilis	Gene_00442	ref|XP_4541824|	81.6	4.24274137163202e-34	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Bifidobacteriales	Ruminococcaceae	Escherichia	Escherichia_coli	Gene_00450	ref|XP_7257286|	73.7	1.33362585779259e-13	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Bifidobacteriales	""	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_00457	ref|XP_2361754|	81.2	5.1690543860227e-25	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Verrucomicrobiae	Verrucomicrobiales	Lachnospiraceae	Akkermansia	Escherichia_coli	Gene_00460	ref|XP_4594620|	73	6.66526685896945e-31	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	""	Bifidobacteriales	Lachnospiraceae	Akkermansia	Bifidobacterium_longum	Gene_00461	ref|XP_9122834|	90.5	5.21538249635987e-46	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	Clostridiales	Enterobacteriaceae	""	Escherichia_coli	Gene_00471	ref|XP_8861175|	60.9	8.01184041699751e-16	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Enterobacterales	Enterobacteriaceae	Bacteroides	Akkermansia_muciniphila	Gene_00472	ref|XP_9028806|	76.5	6.82962719800761e-13	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	Bacteroidales	Bifidobacteriaceae	Bifidobacterium	""	Gene_00475	ref|XP_2548057|	75.7	5.89728312427432e-44	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	""	Verrucomicrobiales	Ruminococcaceae	""	Bifidobacterium_longum	Gene_00481	ref|XP_4720033|	81.6	1.16666801076819e-46	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Bifidobacteriales	Lachnospiraceae	Akkermansia	Akkermansia_muciniphila	Gene_00487	ref|XP_7653078|	60.5	2.16517926143651e-11	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Actinobacteria	Clostridiales	Ruminococcaceae	Bacteroides	Akkermansia_muciniphila	Gene_00490	ref|XP_8788539|	87.2	1.784697035488e-20	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Clostridia	""	Bifidobacteriaceae	""	Bifidobacterium_longum	Gene_00491	ref|XP_5437038|	96.4	5.89423072587819e-06	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	""	Bacteroidales	Bacteroidaceae	Bifidobacterium	Escherichia_coli	Gene_00492	ref|XP_2848246|	76.8	4.73604325040644e-45	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Bacteroidia	""	Bifidobacteriaceae	Akkermansia	""	Gene_00495	ref|XP_4856136|	62.8	3.13546160876968e-08	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Bacteroidia	Bifidobacteriales	Bacteroidaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00497	ref|XP_9206945|	92.9	3.58714700002743e-16	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Enterobacterales	Enterobacteriaceae	Bifidobacterium	Bifidobacterium_longum	Gene_00500	ref|XP_8709774|	78.9	8.48163045773138e-48	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Bifidobacteriales	Bifidobacteriaceae	Akkermansia	Bifidobacterium_longum	Gene_00502	ref|XP_1852241|	91.8	5.11498835018224e-45	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Enterobacterales	Bifidobacteriaceae	Bacteroides	Akkermansia_muciniphila	Gene_00505	ref|XP_3026269|	68.7	1.18990820773927e-07	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Clostridiales	Bifidobacteriaceae	Akkermansia	Akkermansia_muciniphila	Gene_00506	ref|XP_2365080|	80.2	5.62421455950148e-36	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Bacteroidia	""	Ruminococcaceae	Akkermansia	Bacteroides_fragilis	Gene_00508	ref|XP_9648205|	75.8	6.23062064775818e-37	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	""	Verrucomicrobiales	Ruminococcaceae	Akkermansia	Escherichia_coli	Gene_00510	ref|XP_7941505|	81.8	1.90607298104051e-09	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Verrucomicrobiae	""	""	Akkermansia	Faecalibacterium_prausnitzii	Gene_00512	ref|XP_6746478|	94.8	1.67851771351826e-28	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	""	Bifidobacteriales	Enterobacteriaceae	Bacteroides	Akkermansia_muciniphila	Gene_00514	ref|XP_8206198|	74.4	6.06125681835001e-37	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	Clostridiales	Bifidobacteriaceae	Bifidobacterium	Bifidobacterium_longum	Gene_00515	ref|XP_4986044|	72.7	4.53342968188667e-43	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Gammaproteobacteria	Bacteroidales	Lachnospiraceae	Faecalibacterium	Bifidobacterium_longum	Gene_00522	ref|XP_6015267|	91.1	3.75350591132932e-41	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	Bacteroidales	""	Faecalibacterium	Escherichia_coli	Gene_00530	ref|XP_4819102|	90.9	1.12831246117411e-07	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	""	Ruminococcaceae	Akkermansia	Akkermansia_muciniphila	Gene_00531	ref|XP_9655240|	65.7	2.06416221239519e-48	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Verrucomicrobiales	Enterobacteriaceae	Akkermansia	Bifidobacterium_longum	Gene_00533	ref|XP_3103023|	99.5	2.43900974281927e-20	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Clostridiales	Ruminococcaceae	Bifidobacterium	Bacteroides_fragilis	Gene_00536	ref|XP_1605909|	65.3	1.64325142935253e-26	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	Bacteroidales	Enterobacteriaceae	Akkermansia	Bacteroides_fragilis	Gene_00538	ref|XP_8059716|	90.1	8.22368731294905e-43	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	""	Clostridiales	Lachnospiraceae	Bifidobacterium	""	Gene_00544	ref|XP_3051708|	83.7	9.53631452878547e-49	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	""	Verrucomicrobiales	""	Akkermansia	Bifidobacterium_longum	Gene_00545	ref|XP_9094185|	74.9	4.33274883593184e-24	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Bacteroidia	Clostridiales	Bacteroidaceae	Bacteroides	Bifidobacterium_longum	Gene_00548	ref|XP_1049375|	98.5	5.09458644836536e-35	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Verrucomicrobiales	Bifidobacteriaceae	Bacteroides	""	Gene_00549	ref|XP_5641342|	62.1	2.05727848172237e-48	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Clostridia	Bacteroidales	Bifidobacteriaceae	""	Bacteroides_fragilis	Gene_00550	ref|XP_1635700|	72.2	2.01237585714077e-10	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Bacteroidales	Bifidobacteriaceae	Akkermansia	Bifidobacterium_longum	Gene_00552	ref|XP_6648522|	64.3	1.24268282332619e-23	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	""	Enterobacteriaceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_00553	ref|XP_3412334|	69.3	6.89915068094005e-20	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Bacteroidales	Bifidobacteriaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_00554	ref|XP_7359576|	65.7	7.75510523936071e-15	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Bacteroidales	Bacteroidaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_00555	ref|XP_5636482|	93.2	2.46175466228181e-33	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	""	Clostridiales	Lachnospiraceae	Escherichia	""	Gene_00556	ref|XP_4985993|	82.8	8.5863933925771e-35	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Clostridia	Bifidobacteriales	""	Faecalibacterium	Bacteroides_fragilis	Gene_00557	ref|XP_1088653|	98.8	4.3798076470175e-13	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Bacteroidales	""	""	Bifidobacterium_longum	Gene_00560	ref|XP_2935199|	61.8	4.40818256932954e-41	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	""	Enterobacteriaceae	Escherichia	Bifidobacterium_longum	Gene_00561	ref|XP_5722232|	82	3.61677702783449e-40	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Enterobacterales	""	Escherichia	Bacteroides_fragilis	Gene_00567	ref|XP_8777607|	75.3	4.67701452000029e-14	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Bifidobacteriales	Lachnospiraceae	""	Escherichia_coli	Gene_00568	ref|XP_6232862|	65	2.46310448452512e-43	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	""	Verrucomicrobiales	Bifidobacteriaceae	Bifidobacterium	Bifidobacterium_longum	Gene_00569	ref|XP_9677786|	88.5	4.38004513481207e-37	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Enterobacterales	Lachnospiraceae	""	""	Gene_00571	ref|XP_8596842|	81.6	5.36840823161202e-08	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Clostridia	Clostridiales	Bifidobacteriaceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_00573	ref|XP_3450772|	83.8	3.30976815875699e-44	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	""	Bifidobacteriales	Lachnospiraceae	""	Escherichia_coli	Gene_00577	ref|XP_5802480|	74.9	1.63989596722957e-24	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Verrucomicrobiales	Ruminococcaceae	Bacteroides	Escherichia_coli	Gene_00585	ref|XP_6120604|	70	4.20760460842753e-47	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	Verrucomicrobiales	Bifidobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_00593	ref|XP_6411949|	94.6	6.06506390363857e-40	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Enterobacterales	""	Bacteroides	""	Gene_00599	ref|XP_1881402|	89.4	1.28420033670212e-20	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Enterobacterales	Bacteroidaceae	Bifidobacterium	Bacteroides_fragilis	Gene_00600	ref|XP_9103115|	74.9	2.78077920520309e-22	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	""	""	""	Escherichia_coli	Gene_00602	ref|XP_6269230|	69.4	4.09300613301139e-32	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Enterobacterales	Bacteroidaceae	Bacteroides	""	Gene_00605	ref|XP_9291019|	86.4	1.5321695682668e-34	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	""	Enterobacterales	Bifidobacteriaceae	""	Escherichia_coli	Gene_00619	ref|XP_9078425|	64.4	2.72296310038108e-45	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	""	Verrucomicrobiales	Ruminococcaceae	Escherichia	Bifidobacterium_longum	Gene_00646	ref|XP_3356123|	76.9	5.26674449957469e-28	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Bacteroidales	Bifidobacteriaceae	""	Faecalibacterium_prausnitzii	Gene_00655	ref|XP_5147282|	71.4	5.50680061347368e-32	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	""	Enterobacterales	Lachnospiraceae	Escherichia	Bifidobacterium_longum	Gene_00659	ref|XP_2070957|	87.2	1.52915458573686e-29	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Enterobacterales	Ruminococcaceae	Faecalibacterium	Bifidobacterium_longum	Gene_00666	ref|XP_1884079|	90.6	3.05969923216653e-49	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	""	Verrucomicrobiales	Bacteroidaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00673	ref|XP_9147949|	63.1	6.87667573766104e-45	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	""	""	Ruminococcaceae	Bifidobacterium	Escherichia_coli	Gene_00675	ref|XP_8339190|	84	4.67242667032493e-41	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	""	Bifidobacteriales	Bifidobacteriaceae	Bifidobacterium	Akkermansia_muciniphila	Gene_00692	ref|XP_4343610|	68.4	6.79969142566889e-48	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Verrucomicrobiales	Lachnospiraceae	Bifidobacterium	Akkermansia_muciniphila	Gene_00699	ref|XP_6036015|	93.5	2.79771747615922e-08	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Clostridia	Clostridiales	Lachnospiraceae	Faecalibacterium	Escherichia_coli	Gene_00705	ref|XP_2671419|	60.7	2.7288826897906e-13	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Verrucomicrobiae	Bacteroidales	Lachnospiraceae	Bifidobacterium	""	Gene_00707	ref|XP_6338041|	94.5	1.85703124460255e-44	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Enterobacterales	Bifidobacteriaceae	Faecalibacterium	Bifidobacterium_longum	Gene_00708	ref|XP_2483603|	76.1	1.98622282782187e-20	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Bacteroidales	Bifidobacteriaceae	Escherichia	Bifidobacterium_longum	Gene_00709	ref|XP_8475475|	85.9	3.69375429832479e-47	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Bacteroidia	Clostridiales	Enterobacteriaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_00717	ref|XP_3395790|	97.2	2.97752885125978e-30	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	""	Ruminococcaceae	""	""	Gene_00720	ref|XP_6003319|	73.2	1.11040915469682e-12	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Enterobacterales	Ruminococcaceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_00725	ref|XP_1104233|	87.3	2.51946999876285e-27	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	""	Verrucomicrobiales	""	Bifidobacterium	""	Gene_00727	ref|XP_1676104|	96.8	6.08079021447074e-15	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Clostridiales	""	Faecalibacterium	""	Gene_00728	ref|XP_5186616|	92.9	4.5260995553895e-40	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	Bacteroidales	Ruminococcaceae	""	Bacteroides_fragilis	Gene_00729	ref|XP_4272103|	69.9	2.02704664898117e-42	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Bacteroidia	Verrucomicrobiales	Bifidobacteriaceae	Escherichia	Bacteroides_fragilis	Gene_00730	ref|XP_8585012|	73.1	1.26120701497089e-16	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Clostridia	""	Ruminococcaceae	Bifidobacterium	Escherichia_coli	Gene_00732	ref|XP_2597267|	97.1	9.04320996861562e-19	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Bifidobacteriales	""	Akkermansia	Akkermansia_muciniphila	Gene_00740	ref|XP_3802557|	61	2.91734943465965e-26	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Enterobacterales	Enterobacteriaceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_00741	ref|XP_5686914|	84.7	7.66718271282525e-25	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Clostridiales	Ruminococcaceae	Bacteroides	Akkermansia_muciniphila	Gene_00751	ref|XP_1476495|	78.1	1.11302752326167e-36	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Bifidobacteriales	Bifidobacteriaceae	Escherichia	Bacteroides_fragilis	Gene_00756	ref|XP_2216317|	88.9	1.77414905617173e-46	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Actinobacteria	Bacteroidales	Ruminococcaceae	""	Faecalibacterium_prausnitzii	Gene_00762	ref|XP_1858690|	64.5	8.26147306267623e-33	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	""	Bifidobacteriaceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_00772	ref|XP_7576157|	97.6	5.69050430021896e-45	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	""	Verrucomicrobiales	Bacteroidaceae	Faecalibacterium	Escherichia_coli	Gene_00773	ref|XP_4701437|	73.4	1.27333894905594e-09	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Bacteroidales	Lachnospiraceae	Bacteroides	Escherichia_coli	Gene_00779	ref|XP_1642579|	94.5	2.17825707849519e-38	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Bifidobacteriales	""	Akkermansia	Bifidobacterium_longum	Gene_00782	ref|XP_4611887|	62.6	2.63861722483843e-13	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Bacteroidales	Bifidobacteriaceae	Bacteroides	Akkermansia_muciniphila	Gene_00786	ref|XP_1337024|	81.1	1.2944893693521e-26	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Bacteroidales	Lachnospiraceae	Akkermansia	Akkermansia_muciniphila	Gene_00789	ref|XP_8288466|	86.6	2.76455553600122e-46	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Clostridia	Verrucomicrobiales	""	Bacteroides	Bifidobacterium_longum	Gene_00791	ref|XP_3839692|	68.9	5.40481088052134e-07	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Bacteroidales	Lachnospiraceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00795	ref|XP_6524511|	76.5	3.64342568879293e-31	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	""	Bifidobacteriales	Ruminococcaceae	Akkermansia	Bifidobacterium_longum	Gene_00798	ref|XP_5825170|	79	1.25864641191559e-45	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Clostridiales	Enterobacteriaceae	Bifidobacterium	Escherichia_coli	Gene_00805	ref|XP_1881428|	99	1.41598996519418e-09	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Actinobacteria	Enterobacterales	Bifidobacteriaceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_00807	ref|XP_7134132|	63.6	3.36147959490992e-39	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Verrucomicrobiales	Lachnospiraceae	Bifidobacterium	Akkermansia_muciniphila	Gene_00825	ref|XP_4417324|	82.9	8.64686858149218e-23	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Clostridia	""	Ruminococcaceae	Escherichia	Escherichia_coli	Gene_00834	ref|XP_6329057|	74.4	2.36115433960881e-48	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Bacteroidia	Enterobacterales	Ruminococcaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_00838	ref|XP_6598222|	98.7	5.22840218308217e-12	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Bifidobacteriales	Lachnospiraceae	Bacteroides	Akkermansia_muciniphila	Gene_00839	ref|XP_5985795|	86.1	1.39290104649004e-40	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	Enterobacterales	Ruminococcaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_00841	ref|XP_4059462|	95.5	4.10406813662383e-16	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Bacteroidales	Enterobacteriaceae	Bacteroides	""	Gene_00845	ref|XP_5415968|	85.4	6.7854801906293e-25	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Verrucomicrobiales	Ruminococcaceae	""	Akkermansia_muciniphila	Gene_00846	ref|XP_7060762|	97.9	6.09375792215537e-30	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Bifidobacteriales	Bacteroidaceae	Escherichia	Escherichia_coli	Gene_00849	ref|XP_5036122|	65.6	1.52686475633883e-25	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	""	Verrucomicrobiales	Bacteroidaceae	""	Akkermansia_muciniphila	Gene_00852	ref|XP_8540573|	85.3	6.38845985283295e-35	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	""	Bacteroidaceae	Escherichia	Bifidobacterium_longum	Gene_00855	ref|XP_9637155|	90.1	6.56266825636177e-31	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Gammaproteobacteria	""	Enterobacteriaceae	""	""	Gene_00861	ref|XP_4548579|	65.5	7.24437449681176e-10	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Clostridiales	Bacteroidaceae	Bifidobacterium	Akkermansia_muciniphila	Gene_00862	ref|XP_1963655|	79.1	2.1266611381672e-45	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	""	Bacteroidales	Enterobacteriaceae	Bacteroides	""	Gene_00867	ref|XP_4024962|	68.6	1.98282810150549e-28	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	""	Clostridiales	Enterobacteriaceae	""	""	Gene_00874	ref|XP_5948170|	71.9	2.8283576466218e-35	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Enterobacterales	Ruminococcaceae	Akkermansia	""	Gene_00875	ref|XP_9883374|	97.2	5.72943126870563e-49	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Verrucomicrobiales	""	Escherichia	Faecalibacterium_prausnitzii	Gene_00880	ref|XP_9220726|	89	4.31948052178142e-32	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Verrucomicrobiales	Bifidobacteriaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_00881	ref|XP_8744739|	94.7	5.57077446053887e-19	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	""	Bacteroidaceae	Escherichia	Bifidobacterium_longum	Gene_00882	ref|XP_8279768|	90.7	7.31958948927389e-31	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	""	""	""	Bacteroides_fragilis	Gene_00886	ref|XP_4917024|	78.9	3.75507389160864e-06	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Bifidobacteriales	Enterobacteriaceae	Escherichia	Bacteroides_fragilis	Gene_00887	ref|XP_6162855|	99.5	3.69434647345476e-06	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	""	Enterobacterales	Lachnospiraceae	Akkermansia	Akkermansia_muciniphila	Gene_00894	ref|XP_4251381|	74.7	7.96813677841568e-24	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Bifidobacteriales	Enterobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_00910	ref|XP_2563885|	96	6.39136882705761e-44	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	""	""	Bifidobacteriaceae	""	Bifidobacterium_longum	Gene_00913	ref|XP_1883772|	79.4	4.17742359622917e-08	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Verrucomicrobiales	Enterobacteriaceae	Bacteroides	""	Gene_00914	ref|XP_9607385|	84.3	8.78904102977819e-17	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Bacteroidia	Bifidobacteriales	Lachnospiraceae	Bacteroides	""	Gene_00919	ref|XP_8288513|	84.9	1.4526885502893e-32	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Bifidobacteriales	Bacteroidaceae	Bacteroides	""	Gene_00927	ref|XP_3976288|	62.2	1.59029431586066e-17	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Clostridia	""	Bifidobacteriaceae	Escherichia	""	Gene_00928	ref|XP_1889463|	65.5	2.51538148389803e-06	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	""	Bacteroidales	Lachnospiraceae	""	Escherichia_coli	Gene_00937	ref|XP_6963953|	75.3	6.47421907062737e-49	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	Enterobacterales	Bacteroidaceae	""	Faecalibacterium_prausnitzii	Gene_00941	ref|XP_2912643|	66.9	3.69055554635677e-29	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	""	Verrucomicrobiales	Bacteroidaceae	Bacteroides	Escherichia_coli	Gene_00948	ref|XP_6894661|	65.7	3.25567800507878e-23	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Bacteroidales	Lachnospiraceae	Bifidobacterium	Bifidobacterium_longum	Gene_00949	ref|XP_2635799|	71.6	3.48619501316153e-07	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	""	Bifidobacteriaceae	Bacteroides	Escherichia_coli	Gene_00959	ref|XP_2844080|	88.4	4.76558072998975e-47	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Enterobacterales	Lachnospiraceae	Akkermansia	Bifidobacterium_longum	Gene_00961	ref|XP_9860481|	83.2	9.06188958051004e-35	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	""	Clostridiales	Bifidobacteriaceae	Akkermansia	Akkermansia_muciniphila	Gene_00962	ref|XP_9021636|	77.4	7.48946858605601e-22	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Clostridiales	Enterobacteriaceae	Akkermansia	""	Gene_00966	ref|XP_2605591|	66	9.69956123914477e-28	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Verrucomicrobiae	Bacteroidales	Ruminococcaceae	Escherichia	Escherichia_coli	Gene_00967	ref|XP_1814540|	87.3	2.6707001521728e-16	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Verrucomicrobiales	""	Escherichia	Akkermansia_muciniphila	Gene_00969	ref|XP_6951461|	74.6	8.96197788892376e-31	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Clostridiales	""	Bacteroides	Escherichia_coli	Gene_00970	ref|XP_7424666|	89.7	6.1285359432582e-43	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	""	Bifidobacteriales	Lachnospiraceae	Bacteroides	Bacteroides_fragilis	Gene_00971	ref|XP_8271804|	96.1	1.9245065253634e-23	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	""	Bifidobacteriaceae	Escherichia	Akkermansia_muciniphila	Gene_00976	ref|XP_1578684|	93	3.32743948811938e-49	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	""	Enterobacterales	Bifidobacteriaceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_00979	ref|XP_6245729|	68.8	1.12793471153961e-22	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Verrucomicrobiales	Bacteroidaceae	Akkermansia	Escherichia_coli	Gene_00998	ref|XP_1182860|	61.7	5.17234897740287e-22	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Clostridiales	Bifidobacteriaceae	Akkermansia	Bifidobacterium_longum	Gene_01000	ref|XP_6463789|	87.6	1.9468881647795e-14	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Actinobacteria	Enterobacterales	Enterobacteriaceae	""	Bifidobacterium_longum	Gene_01002	ref|XP_1801829|	86.8	1.18670125382506e-22	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Enterobacterales	Lachnospiraceae	Bifidobacterium	Akkermansia_muciniphila	Gene_01004	ref|XP_1191620|	76.1	3.06846247853824e-50	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Bacteroidia	Enterobacterales	Bifidobacteriaceae	Akkermansia	Bacteroides_fragilis	Gene_01005	ref|XP_5510083|	96.1	8.38112892250142e-43	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Clostridiales	Bacteroidaceae	Bifidobacterium	Bacteroides_fragilis	Gene_01006	ref|XP_5920104|	87.5	1.70178183248778e-21	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Verrucomicrobiales	""	Bifidobacterium	Escherichia_coli	Gene_01012	ref|XP_9363347|	80.3	6.56282957014773e-25	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Verrucomicrobiales	Bifidobacteriaceae	Faecalibacterium	""	Gene_01014	ref|XP_2465019|	63.8	9.22029622936583e-39	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Verrucomicrobiae	Bifidobacteriales	Bifidobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01017	ref|XP_6278729|	66.1	1.67854587891427e-07	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Enterobacterales	""	""	Bifidobacterium_longum	Gene_01020	ref|XP_4029506|	70.4	1.88865495616164e-18	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	""	Bacteroidales	Lachnospiraceae	Faecalibacterium	Bacteroides_fragilis	Gene_01022	ref|XP_9710295|	82.4	1.44437432852329e-21	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	""	""	Bifidobacteriaceae	Escherichia	Akkermansia_muciniphila	Gene_01024	ref|XP_1349078|	78.2	1.85236363013172e-43	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Clostridia	Clostridiales	Ruminococcaceae	Escherichia	Bifidobacterium_longum	Gene_01029	ref|XP_1877089|	87.7	1.54851377525943e-48	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	""	Ruminococcaceae	Escherichia	Bacteroides_fragilis	Gene_01031	ref|XP_1801072|	91.8	1.72445687085889e-28	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Bacteroidales	Lachnospiraceae	Bifidobacterium	""	Gene_01035	ref|XP_6111239|	84.5	7.93881437494309e-50	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	""	Enterobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01039	ref|XP_3302093|	72.6	7.00068517311669e-12	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Bifidobacteriales	Bifidobacteriaceae	Faecalibacterium	Escherichia_coli	Gene_01040	ref|XP_3244598|	84.1	1.61034922711741e-35	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	""	""	Escherichia	Escherichia_coli	Gene_01041	ref|XP_4606449|	93.8	8.0572215551088e-13	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	""	Bacteroidaceae	Akkermansia	Akkermansia_muciniphila	Gene_01042	ref|XP_5663964|	84.9	5.22883338805743e-17	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Bacteroidales	""	Bacteroides	Bifidobacterium_longum	Gene_01043	ref|XP_6326403|	78.9	4.34542975828281e-27	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Bifidobacteriales	Bifidobacteriaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_01044	ref|XP_5378120|	86.6	4.08381124450976e-23	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Bifidobacteriales	""	Bacteroides	Escherichia_coli	Gene_01047	ref|XP_3963940|	71.7	1.12808899732399e-14	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	""	Verrucomicrobiales	""	Escherichia	Escherichia_coli	Gene_01050	ref|XP_9277302|	76.5	3.0076263753469e-10	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Bacteroidales	Bacteroidaceae	Akkermansia	Akkermansia_muciniphila	Gene_01053	ref|XP_2059954|	89.2	1.15975706799708e-10	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Verrucomicrobiales	Ruminococcaceae	""	""	Gene_01054	ref|XP_2836209|	78.5	2.34829079350633e-20	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Bacteroidales	Lachnospiraceae	Bifidobacterium	Bifidobacterium_longum	Gene_01060	ref|XP_7560750|	63.2	1.00268594404939e-18	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	""	Clostridiales	Bifidobacteriaceae	Faecalibacterium	Bacteroides_fragilis	Gene_01062	ref|XP_8432648|	85.8	4.84952760838681e-23	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Bacteroidales	Lachnospiraceae	Bacteroides	Akkermansia_muciniphila	Gene_01064	ref|XP_7758831|	62.4	1.26438681950935e-11	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Actinobacteria	""	Lachnospiraceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01069	ref|XP_4884306|	63.6	2.40196886013927e-15	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Bifidobacteriales	Bacteroidaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01070	ref|XP_4033716|	98.1	3.21654737249767e-20	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Bacteroidales	Enterobacteriaceae	""	Akkermansia_muciniphila	Gene_01081	ref|XP_2981753|	78.5	7.94907852075071e-46	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	""	Enterobacterales	""	""	Escherichia_coli	Gene_01082	ref|XP_8736733|	83.7	2.35968693061803e-44	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	""	Bacteroidaceae	Akkermansia	Bacteroides_fragilis	Gene_01093	ref|XP_9612008|	69.5	3.59296211810696e-41	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Bifidobacteriales	Ruminococcaceae	Escherichia	Escherichia_coli	Gene_01107	ref|XP_6762720|	82.9	1.85658996254872e-44	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	""	Ruminococcaceae	""	Escherichia_coli	Gene_01109	ref|XP_1280400|	80.6	9.89255988906671e-10	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Bifidobacteriales	""	""	Akkermansia_muciniphila	Gene_01110	ref|XP_7802791|	63.2	4.11020933508821e-22	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Bacteroidia	Enterobacterales	Bacteroidaceae	Bifidobacterium	""	Gene_01123	ref|XP_6733716|	67.4	1.00814659707693e-47	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Verrucomicrobiales	""	Bifidobacterium	""	Gene_01125	ref|XP_9527049|	80.8	1.25859034198551e-34	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	""	Bifidobacteriales	Enterobacteriaceae	Bifidobacterium	Bifidobacterium_longum	Gene_01130	ref|XP_8826059|	60.5	1.03475614186973e-40	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Enterobacterales	Ruminococcaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01142	ref|XP_7241400|	91.9	5.79792013982751e-27	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Gammaproteobacteria	Enterobacterales	Ruminococcaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01145	ref|XP_8445572|	65.7	1.37256819441401e-06	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Bifidobacteriales	Lachnospiraceae	Escherichia	Bacteroides_fragilis	Gene_01146	ref|XP_2373238|	67	2.35381725597987e-35	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	Enterobacterales	Bifidobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01147	ref|XP_6367625|	89.4	3.4115317656258e-47	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Clostridia	Verrucomicrobiales	Bacteroidaceae	Akkermansia	Escherichia_coli	Gene_01151	ref|XP_7751990|	86.4	1.98816576203377e-41	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	""	Enterobacterales	Lachnospiraceae	Bifidobacterium	Bacteroides_fragilis	Gene_01154	ref|XP_4708946|	94.9	1.19410286871442e-46	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Verrucomicrobiae	""	Ruminococcaceae	""	Escherichia_coli	Gene_01157	ref|XP_3258395|	90.4	1.6126550404556e-17	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Bifidobacteriales	Bacteroidaceae	""	Faecalibacterium_prausnitzii	Gene_01160	ref|XP_1002355|	74.1	4.05297310580992e-29	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	""	Bifidobacteriales	Bifidobacteriaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01161	ref|XP_5248461|	88.8	5.69786506724836e-24	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	Bacteroidales	Ruminococcaceae	Akkermansia	""	Gene_01162	ref|XP_9339857|	70.4	2.02711304243227e-11	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Bacteroidales	Bifidobacteriaceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_01165	ref|XP_4159179|	96.3	4.51191241771548e-43	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	""	""	""	Escherichia	""	Gene_01167	ref|XP_2474918|	71.2	1.36340821473217e-50	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Actinobacteria	Enterobacterales	Bifidobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01168	ref|XP_7230320|	76.7	1.17192798691343e-13	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	Bifidobacteriales	Bifidobacteriaceae	Escherichia	Bacteroides_fragilis	Gene_01171	ref|XP_5381269|	71.9	8.93346002295595e-32	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Bacteroidia	Clostridiales	Enterobacteriaceae	Bifidobacterium	Bacteroides_fragilis	Gene_01173	ref|XP_3075086|	91	1.83104286515907e-45	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Verrucomicrobiales	""	Bacteroides	Bifidobacterium_longum	Gene_01184	ref|XP_8424757|	60.7	1.71087605153699e-43	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Verrucomicrobiales	Lachnospiraceae	Escherichia	Bifidobacterium_longum	Gene_01188	ref|XP_5750013|	69.6	2.91992756277655e-14	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	Verrucomicrobiales	Bacteroidaceae	""	""	Gene_01199	ref|XP_1700563|	72.8	2.47505375167378e-41	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	""	""	Ruminococcaceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_01201	ref|XP_6864962|	64.7	1.24788546581791e-10	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Bifidobacteriales	Bifidobacteriaceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_01213	ref|XP_3132019|	93.1	1.08736133206465e-41	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Bacteroidales	Lachnospiraceae	Escherichia	""	Gene_01221	ref|XP_6195529|	61.5	1.8667674061828e-39	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	""	Enterobacterales	Enterobacteriaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01222	ref|XP_1556059|	65.5	1.85889894461266e-38	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Bacteroidales	Lachnospiraceae	Bacteroides	Bacteroides_fragilis	Gene_01223	ref|XP_3405700|	68	4.97185440464611e-09	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Verrucomicrobiae	Clostridiales	Bacteroidaceae	Escherichia	Akkermansia_muciniphila	Gene_01229	ref|XP_7166766|	71.5	8.85522280153615e-34	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Clostridiales	Lachnospiraceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_01230	ref|XP_4303579|	95.5	7.88981305308758e-24	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Bacteroidia	Clostridiales	Bacteroidaceae	Faecalibacterium	Bifidobacterium_longum	Gene_01231	ref|XP_5918673|	64.1	5.94994953329889e-37	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Bacteroidales	Bacteroidaceae	Faecalibacterium	Bacteroides_fragilis	Gene_01234	ref|XP_8511425|	77.4	2.25544079760378e-08	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Bacteroidia	Enterobacterales	Enterobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01237	ref|XP_7335930|	93	5.57745153243197e-46	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Enterobacterales	Enterobacteriaceae	Bifidobacterium	""	Gene_01240	ref|XP_1163249|	61.4	8.51313007285487e-48	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Clostridia	Verrucomicrobiales	Bacteroidaceae	Akkermansia	""	Gene_01245	ref|XP_3781149|	91.7	7.01848265331012e-21	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Bacteroidales	Bifidobacteriaceae	""	Faecalibacterium_prausnitzii	Gene_01253	ref|XP_9436377|	60.2	5.97179857169136e-15	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Bifidobacteriales	Bacteroidaceae	Escherichia	""	Gene_01255	ref|XP_2814192|	91.3	5.76590734195666e-37	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Verrucomicrobiales	Bifidobacteriaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_01262	ref|XP_9369384|	88.6	5.15442076599946e-17	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Clostridiales	Enterobacteriaceae	Escherichia	""	Gene_01263	ref|XP_8121862|	82.5	5.53663678463464e-48	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Enterobacterales	""	Akkermansia	""	Gene_01266	ref|XP_8657841|	64.5	4.20035559567755e-48	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	""	Bacteroidales	Ruminococcaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_01268	ref|XP_3838688|	89.8	6.95940471805629e-50	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Bifidobacteriales	Bifidobacteriaceae	Faecalibacterium	Escherichia_coli	Gene_01275	ref|XP_9517907|	75.6	5.57335314930735e-45	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Clostridiales	Ruminococcaceae	Faecalibacterium	Escherichia_coli	Gene_01276	ref|XP_7706390|	69	2.96269696034144e-50	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Clostridia	Clostridiales	Lachnospiraceae	Bifidobacterium	""	Gene_01280	ref|XP_3507383|	91.8	2.23569467534693e-33	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Verrucomicrobiae	Bacteroidales	Bacteroidaceae	Akkermansia	Akkermansia_muciniphila	Gene_01282	ref|XP_5555968|	97.9	1.03136074894276e-10	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Clostridiales	Enterobacteriaceae	""	""	Gene_01283	ref|XP_1868534|	73.3	3.10554898154976e-47	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Clostridiales	Bifidobacteriaceae	""	Akkermansia_muciniphila	Gene_01287	ref|XP_5042672|	96.5	4.45034125121885e-23	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Verrucomicrobiae	Verrucomicrobiales	Lachnospiraceae	Faecalibacterium	Bacteroides_fragilis	Gene_01290	ref|XP_8505845|	76.7	1.77942312799273e-17	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Verrucomicrobiales	Ruminococcaceae	Faecalibacterium	Bifidobacterium_longum	Gene_01307	ref|XP_4957808|	73.2	3.88270769888388e-06	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Enterobacterales	Bacteroidaceae	Bifidobacterium	""	Gene_01311	ref|XP_6600429|	96.3	1.05537818132502e-43	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Verrucomicrobiae	Bacteroidales	Bacteroidaceae	Faecalibacterium	Bacteroides_fragilis	Gene_01316	ref|XP_2452908|	78.8	1.43064080767716e-13	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	Bacteroidales	Enterobacteriaceae	""	Bifidobacterium_longum	Gene_01320	ref|XP_6342487|	79	5.27203785580127e-37	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Bacteroidia	Enterobacterales	""	Escherichia	Akkermansia_muciniphila	Gene_01321	ref|XP_7240749|	98.7	2.00576707585113e-29	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Bacteroidales	Bifidobacteriaceae	Akkermansia	Bacteroides_fragilis	Gene_01323	ref|XP_8673401|	93.1	2.87132778948224e-34	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	""	""	Bacteroidaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01325	ref|XP_8531951|	92.6	1.69560700217865e-25	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Clostridiales	Enterobacteriaceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_01326	ref|XP_1032327|	79.2	1.47908340962385e-50	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Clostridiales	Bacteroidaceae	Akkermansia	Akkermansia_muciniphila	Gene_01333	ref|XP_8588425|	61.4	3.34285891893587e-21	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Bifidobacteriales	Bacteroidaceae	""	Faecalibacterium_prausnitzii	Gene_01335	ref|XP_3543143|	81.9	6.54381253543138e-17	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Clostridiales	Lachnospiraceae	""	Escherichia_coli	Gene_01337	ref|XP_9725739|	85.4	4.4274263404979e-13	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Bifidobacteriales	Enterobacteriaceae	Akkermansia	Bifidobacterium_longum	Gene_01342	ref|XP_3257229|	60.3	1.34628066814156e-35	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Enterobacterales	Bacteroidaceae	Akkermansia	Akkermansia_muciniphila	Gene_01344	ref|XP_8612537|	93.2	1.77217616739147e-48	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	Enterobacterales	""	Faecalibacterium	""	Gene_01346	ref|XP_4635243|	65.1	4.99143452633709e-47	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Clostridiales	Ruminococcaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_01357	ref|XP_6166888|	67.5	2.66823492430872e-17	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Bacteroidales	Bifidobacteriaceae	""	""	Gene_01359	ref|XP_3661998|	67.3	4.14516337873043e-27	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Clostridiales	Bifidobacteriaceae	Akkermansia	""	Gene_01371	ref|XP_1447250|	81.6	1.17966846424072e-33	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Verrucomicrobiales	Lachnospiraceae	Faecalibacterium	Bifidobacterium_longum	Gene_01382	ref|XP_4265420|	97.1	6.2937061597795e-15	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Gammaproteobacteria	Clostridiales	Lachnospiraceae	""	Bifidobacterium_longum	Gene_01385	ref|XP_7811942|	69.3	1.65269283595485e-10	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	""	Verrucomicrobiales	Bacteroidaceae	Bifidobacterium	Bacteroides_fragilis	Gene_01387	ref|XP_3001925|	66.2	2.14590073901013e-28	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Enterobacterales	Bifidobacteriaceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_01391	ref|XP_8898004|	73.4	7.07499246950703e-38	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Enterobacterales	Lachnospiraceae	Escherichia	Akkermansia_muciniphila	Gene_01394	ref|XP_8948569|	88.8	1.42429750637375e-43	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	""	Bacteroidales	Ruminococcaceae	""	""	Gene_01414	ref|XP_3187293|	83.3	1.82470736379686e-23	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	""	Enterobacterales	Lachnospiraceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_01415	ref|XP_3239710|	60.6	3.21336080355914e-48	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Bifidobacteriales	Bifidobacteriaceae	""	Faecalibacterium_prausnitzii	Gene_01417	ref|XP_1607942|	93.3	1.5179101940853e-26	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Enterobacterales	Bifidobacteriaceae	""	Bacteroides_fragilis	Gene_01418	ref|XP_9857717|	81.6	1.86529833001606e-10	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	""	Bifidobacteriales	Bifidobacteriaceae	""	""	Gene_01419	ref|XP_8790747|	63.1	2.26182487645543e-26	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	""	""	""	Akkermansia	Escherichia_coli	Gene_01426	ref|XP_5830312|	75.9	3.61474697729082e-28	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Bacteroidia	""	Ruminococcaceae	Akkermansia	Bifidobacterium_longum	Gene_01431	ref|XP_7848114|	64.8	2.17436378266684e-41	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Bifidobacteriales	Lachnospiraceae	Faecalibacterium	""	Gene_01433	ref|XP_7555215|	94.4	8.17940924849061e-50	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Bacteroidia	Enterobacterales	""	Faecalibacterium	""	Gene_01435	ref|XP_1881841|	83.1	9.32052115762552e-10	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Bifidobacteriales	Bacteroidaceae	Escherichia	Escherichia_coli	Gene_01444	ref|XP_3711135|	87.1	2.9105985584446e-32	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Gammaproteobacteria	Clostridiales	Enterobacteriaceae	Faecalibacterium	Escherichia_coli	Gene_01466	ref|XP_4304286|	69.9	6.30627827498352e-31	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Clostridiales	Ruminococcaceae	Escherichia	Bacteroides_fragilis	Gene_01469	ref|XP_7443524|	87	6.00905414627008e-14	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Actinobacteria	Clostridiales	Ruminococcaceae	Escherichia	Akkermansia_muciniphila	Gene_01473	ref|XP_6326122|	95	8.80044504252262e-09	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Verrucomicrobiae	Bifidobacteriales	Enterobacteriaceae	""	Bifidobacterium_longum	Gene_01476	ref|XP_2995163|	65.5	7.5309026822088e-31	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Bacteroidia	Bifidobacteriales	Bacteroidaceae	Bifidobacterium	Bifidobacterium_longum	Gene_01477	ref|XP_2113539|	97.3	3.36537528926608e-38	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Bifidobacteriales	Lachnospiraceae	Faecalibacterium	""	Gene_01479	ref|XP_4822546|	67.9	3.07727206259799e-25	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Enterobacterales	""	Bacteroides	Faecalibacterium_prausnitzii	Gene_01482	ref|XP_3734537|	71.7	1.62554571738782e-18	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Bacteroidia	Clostridiales	""	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_01483	ref|XP_7121554|	83.8	1.95790292726767e-06	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Verrucomicrobiales	Bifidobacteriaceae	Bifidobacterium	""	Gene_01484	ref|XP_1947250|	75.5	2.0063640341667e-33	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	""	Enterobacteriaceae	Bifidobacterium	Escherichia_coli	Gene_01490	ref|XP_3292530|	97.9	2.09229515056045e-43	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	""	Bifidobacteriaceae	Escherichia	""	Gene_01493	ref|XP_9496793|	91.7	3.95497832574911e-19	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	""	""	Lachnospiraceae	Faecalibacterium	Bifidobacterium_longum	Gene_01497	ref|XP_1807944|	76	5.22580811869947e-21	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	""	Bifidobacteriaceae	Bifidobacterium	Bifidobacterium_longum	Gene_01499	ref|XP_1085925|	74.6	4.98245760896098e-46	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Bacteroidales	Enterobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01500	ref|XP_5998079|	97.4	1.06670183838431e-20	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Clostridiales	Bifidobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01506	ref|XP_9462075|	80.8	8.14511483481868e-49	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	""	Enterobacteriaceae	Escherichia	""	Gene_01507	ref|XP_1013722|	71.4	1.12959460861886e-38	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Verrucomicrobiae	""	Bacteroidaceae	Escherichia	Bacteroides_fragilis	Gene_01509	ref|XP_3977141|	65.7	1.55596024883989e-23	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Clostridiales	Ruminococcaceae	Escherichia	Bacteroides_fragilis	Gene_01514	ref|XP_5479302|	92.9	3.23741302757956e-07	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Clostridiales	Ruminococcaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01527	ref|XP_9588169|	60.7	1.6811971372813e-18	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Bifidobacteriales	Bacteroidaceae	""	Escherichia_coli	Gene_01528	ref|XP_5961544|	62.4	6.95398362826142e-37	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Clostridia	Bifidobacteriales	Lachnospiraceae	Bifidobacterium	""	Gene_01530	ref|XP_7840225|	68.1	1.27176867669683e-29	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	Bacteroidales	Bifidobacteriaceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_01531	ref|XP_1967927|	69.1	1.80174067458593e-08	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Gammaproteobacteria	Enterobacterales	Lachnospiraceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01532	ref|XP_4773183|	83.2	1.56358574152897e-44	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Gammaproteobacteria	Bifidobacteriales	Bacteroidaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01542	ref|XP_4306351|	68	1.64504141756984e-34	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Enterobacterales	Enterobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01544	ref|XP_6629516|	78.9	1.51889812351186e-41	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Bifidobacteriales	Lachnospiraceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_01545	ref|XP_8785597|	60.8	1.17449486559904e-12	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Verrucomicrobiae	Bacteroidales	Ruminococcaceae	Bifidobacterium	Akkermansia_muciniphila	Gene_01548	ref|XP_9667648|	78	4.59532373984758e-24	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Verrucomicrobiales	Lachnospiraceae	Bifidobacterium	""	Gene_01557	ref|XP_5784871|	95.1	2.07117996630819e-47	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Gammaproteobacteria	Bifidobacteriales	""	Escherichia	Akkermansia_muciniphila	Gene_01560	ref|XP_7443535|	66.9	1.61707158719968e-17	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Clostridiales	Lachnospiraceae	Escherichia	Bacteroides_fragilis	Gene_01562	ref|XP_4267400|	66.1	1.75819900226807e-41	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Bacteroidales	Bifidobacteriaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_01563	ref|XP_1577565|	91.3	9.51900033252052e-25	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Clostridiales	Bacteroidaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01569	ref|XP_8235219|	67.1	2.22449414750435e-08	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	""	Bifidobacteriaceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_01570	ref|XP_1095111|	90.3	1.00800243978656e-07	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Actinobacteria	""	Bacteroidaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01572	ref|XP_8908139|	94	1.8574098724175e-20	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Verrucomicrobiae	""	Bacteroidaceae	""	""	Gene_01573	ref|XP_6071945|	93.3	2.33398094834161e-39	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	""	Bifidobacteriales	Ruminococcaceae	Escherichia	Akkermansia_muciniphila	Gene_01579	ref|XP_1084314|	63.2	1.51710653599575e-16	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	""	Bifidobacteriales	Ruminococcaceae	""	Escherichia_coli	Gene_01581	ref|XP_2635850|	83.8	1.17007321429881e-15	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Enterobacterales	Enterobacteriaceae	Bacteroides	Bifidobacterium_longum	Gene_01582	ref|XP_2841085|	97.1	3.93536830096506e-47	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Clostridiales	Enterobacteriaceae	Escherichia	Bifidobacterium_longum	Gene_01583	ref|XP_2089961|	77.3	1.76557914864324e-07	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Actinobacteria	Verrucomicrobiales	""	Bacteroides	Akkermansia_muciniphila	Gene_01585	ref|XP_6305501|	62.7	2.90440248381857e-10	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Verrucomicrobiales	Bifidobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01586	ref|XP_1933342|	88.6	1.03776496270685e-25	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Enterobacterales	Bacteroidaceae	""	""	Gene_01588	ref|XP_7928965|	94	3.20348965037463e-31	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Verrucomicrobiae	""	Enterobacteriaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01589	ref|XP_9964337|	60.3	2.20182449697027e-43	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Clostridiales	Bifidobacteriaceae	Escherichia	""	Gene_01596	ref|XP_1890251|	88.6	8.60314905263019e-29	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	""	Clostridiales	Enterobacteriaceae	Faecalibacterium	""	Gene_01597	ref|XP_3112830|	95.7	2.00007220867894e-10	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Gammaproteobacteria	Enterobacterales	Ruminococcaceae	""	Akkermansia_muciniphila	Gene_01601	ref|XP_5340196|	80	1.76325347973885e-39	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Clostridiales	Lachnospiraceae	Akkermansia	Akkermansia_muciniphila	Gene_01603	ref|XP_8091775|	60.3	1.90417087697462e-38	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Verrucomicrobiales	Enterobacteriaceae	""	Bifidobacterium_longum	Gene_01604	ref|XP_5267039|	97.2	1.6798686709648e-08	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Enterobacterales	Enterobacteriaceae	""	Bacteroides_fragilis	Gene_01607	ref|XP_1274583|	79.6	3.47717039082797e-18	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Clostridia	Verrucomicrobiales	Bacteroidaceae	Faecalibacterium	Bifidobacterium_longum	Gene_01615	ref|XP_5476500|	93.3	9.05666783540855e-32	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Enterobacterales	Lachnospiraceae	Akkermansia	Akkermansia_muciniphila	Gene_01624	ref|XP_6979636|	91.2	4.29188047169757e-06	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Verrucomicrobiae	""	""	Bifidobacterium	""	Gene_01626	ref|XP_1303391|	95.8	6.74972939915622e-39	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Actinobacteria	Bifidobacteriales	Bacteroidaceae	Bifidobacterium	""	Gene_01628	ref|XP_9592966|	68	6.00307259860107e-22	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	""	Bacteroidaceae	Akkermansia	""	Gene_01632	ref|XP_2126714|	75.9	4.81896521026679e-12	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Clostridia	Bifidobacteriales	""	Faecalibacterium	""	Gene_01634	ref|XP_8630138|	77.2	6.19707099950544e-34	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Verrucomicrobiales	""	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01635	ref|XP_5214001|	94.3	1.00651639592732e-25	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Bacteroidales	Lachnospiraceae	Bacteroides	Bifidobacterium_longum	Gene_01641	ref|XP_8405097|	66	1.57195069810613e-31	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	""	Bifidobacteriales	""	Bifidobacterium	Akkermansia_muciniphila	Gene_01646	ref|XP_9277246|	99.5	4.74800659260409e-41	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	""	Lachnospiraceae	Faecalibacterium	Faecalibacterium_prausnitzii	Gene_01647	ref|XP_1636721|	89.8	6.80526268758682e-47	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Clostridia	Verrucomicrobiales	""	Bifidobacterium	""	Gene_01651	ref|XP_9288769|	84.1	1.28872665537032e-07	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Verrucomicrobiales	Ruminococcaceae	Bacteroides	""	Gene_01663	ref|XP_3189187|	85.2	1.06426200840996e-37	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Clostridiales	Lachnospiraceae	Bifidobacterium	Bifidobacterium_longum	Gene_01681	ref|XP_1335632|	71.1	2.43962688643818e-33	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Bacteroidia	Enterobacterales	Bacteroidaceae	Akkermansia	Escherichia_coli	Gene_01692	ref|XP_4766509|	66.5	6.86104265407855e-39	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Bacteroidia	Verrucomicrobiales	Bacteroidaceae	Akkermansia	""	Gene_01695	ref|XP_8653617|	86.5	2.93711417216122e-42	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Verrucomicrobiales	Ruminococcaceae	""	Escherichia_coli	Gene_01698	ref|XP_2858804|	69.1	3.55673596120459e-12	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	""	Ruminococcaceae	Bacteroides	Escherichia_coli	Gene_01700	ref|XP_8615207|	94.9	1.28071380075507e-15	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Actinobacteria	Clostridiales	""	""	Akkermansia_muciniphila	Gene_01705	ref|XP_3411454|	90	2.44910291083313e-16	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Verrucomicrobiales	Bifidobacteriaceae	""	Akkermansia_muciniphila	Gene_01709	ref|XP_6660035|	93	9.98140944199763e-28	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	""	Bifidobacteriaceae	Akkermansia	Escherichia_coli	Gene_01712	ref|XP_8305772|	85	7.09645265683407e-13	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	""	Verrucomicrobiales	Bacteroidaceae	Escherichia	Bacteroides_fragilis	Gene_01714	ref|XP_6644641|	74.5	2.25632538919248e-34	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Verrucomicrobiales	""	""	Akkermansia_muciniphila	Gene_01730	ref|XP_5096917|	62.3	1.45192431835905e-10	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	""	Bacteroidales	""	""	Faecalibacterium_prausnitzii	Gene_01733	ref|XP_8399458|	78.3	5.2043694934527e-28	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Bacteroidales	""	Bacteroides	Escherichia_coli	Gene_01737	ref|XP_9762610|	98.1	1.53835667042514e-30	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	""	""	Lachnospiraceae	""	Escherichia_coli	Gene_01743	ref|XP_5635623|	85	1.93693517513634e-30	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Verrucomicrobiales	Bifidobacteriaceae	Akkermansia	Akkermansia_muciniphila	Gene_01747	ref|XP_6122086|	90.7	1.50249985504274e-07	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Actinobacteria	Enterobacterales	Bacteroidaceae	Akkermansia	Akkermansia_muciniphila	Gene_01749	ref|XP_5585679|	80	3.93045935292918e-23	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	Enterobacterales	Lachnospiraceae	Bifidobacterium	Bifidobacterium_longum	Gene_01750	ref|XP_4472792|	76.2	8.73681969277308e-16	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Bacteroidales	Lachnospiraceae	""	Escherichia_coli	Gene_01758	ref|XP_3271522|	82	1.15388673909034e-30	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Bacteroidales	""	""	Bifidobacterium_longum	Gene_01759	ref|XP_8622129|	87.3	1.09518094991523e-17	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Verrucomicrobiae	Bifidobacteriales	Enterobacteriaceae	Akkermansia	""	Gene_01763	ref|XP_4051756|	62.4	3.91626483407847e-28	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Gammaproteobacteria	Bifidobacteriales	Enterobacteriaceae	""	Bacteroides_fragilis	Gene_01768	ref|XP_3093177|	65.4	2.52179727453325e-27	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	""	""	Enterobacteriaceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01770	ref|XP_8383637|	68	1.1880113918186e-22	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Verrucomicrobiales	Enterobacteriaceae	Akkermansia	""	Gene_01772	ref|XP_8002725|	73.2	1.00454654514456e-17	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Verrucomicrobiae	Bacteroidales	Enterobacteriaceae	Bacteroides	Bifidobacterium_longum	Gene_01777	ref|XP_1517788|	64.8	6.11701075386964e-45	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	Bacteroidales	Bifidobacteriaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_01778	ref|XP_6967639|	72.2	2.7510311435614e-24	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Verrucomicrobiales	""	Bifidobacterium	Akkermansia_muciniphila	Gene_01781	ref|XP_9150921|	71.7	1.12353314765465e-23	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Bacteroidales	Bacteroidaceae	Akkermansia	Bacteroides_fragilis	Gene_01782	ref|XP_4062890|	69.6	7.44179475669298e-43	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Verrucomicrobiales	Ruminococcaceae	""	Akkermansia_muciniphila	Gene_01786	ref|XP_3860176|	98.5	1.55455487113429e-49	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Bifidobacteriales	Bacteroidaceae	Akkermansia	Bacteroides_fragilis	Gene_01789	ref|XP_7718166|	86.5	2.17068889017125e-38	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Bacteroidia	Bacteroidales	Enterobacteriaceae	""	Escherichia_coli	Gene_01798	ref|XP_3823974|	70.6	1.28489041461395e-33	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Verrucomicrobiae	Clostridiales	Enterobacteriaceae	Bifidobacterium	Bacteroides_fragilis	Gene_01801	ref|XP_8679842|	72.7	8.50434534577073e-10	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	Enterobacterales	Enterobacteriaceae	Escherichia	Akkermansia_muciniphila	Gene_01807	ref|XP_3059947|	85.5	6.21840196539006e-45	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	""	Lachnospiraceae	""	Bacteroides_fragilis	Gene_01808	ref|XP_7659176|	65.1	1.23259577508388e-28	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Actinobacteria	Enterobacterales	""	""	""	Gene_01810	ref|XP_5024234|	80.4	1.93292637904034e-29	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	""	""	Bifidobacteriaceae	Faecalibacterium	""	Gene_01813	ref|XP_1595692|	87.2	1.9436043684047e-38	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	""	Clostridiales	""	Akkermansia	Bacteroides_fragilis	Gene_01815	ref|XP_2278565|	65.7	7.47852607405686e-25	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Enterobacterales	Bifidobacteriaceae	Bifidobacterium	Bacteroides_fragilis	Gene_01816	ref|XP_4490993|	72.3	1.8076284402062e-48	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Bacteroidales	Bifidobacteriaceae	Akkermansia	Akkermansia_muciniphila	Gene_01820	ref|XP_1009410|	96.4	1.6206649187264e-16	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Clostridia	Bifidobacteriales	Bacteroidaceae	""	Akkermansia_muciniphila	Gene_01823	ref|XP_6773941|	72.2	5.52694821425541e-26	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Bifidobacteriales	Enterobacteriaceae	Bacteroides	Faecalibacterium_prausnitzii	Gene_01829	ref|XP_2889941|	98.8	3.24914369368871e-43	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Clostridiales	Lachnospiraceae	""	Escherichia_coli	Gene_01830	ref|XP_9104533|	87.2	2.13348654093163e-30	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	""	Enterobacterales	Lachnospiraceae	Bifidobacterium	Escherichia_coli	Gene_01834	ref|XP_5576043|	82.6	5.88076551450295e-23	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Actinobacteria	Clostridiales	Enterobacteriaceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_01835	ref|XP_9219250|	87.3	6.16169596237915e-27	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	Gammaproteobacteria	""	Lachnospiraceae	Faecalibacterium	Akkermansia_muciniphila	Gene_01836	ref|XP_1677552|	88.7	1.46019635593379e-31	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Bacteroidales	Enterobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01838	ref|XP_3604148|	73.3	1.4389648595975e-45	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Bacteroidia	Bacteroidales	""	Bacteroides	""	Gene_01843	ref|XP_6075488|	82	4.02368802488786e-37	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Clostridia	Bacteroidales	Ruminococcaceae	Escherichia	Bacteroides_fragilis	Gene_01845	ref|XP_2477973|	62	2.39342735005908e-06	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Gammaproteobacteria	Bifidobacteriales	Enterobacteriaceae	Faecalibacterium	Escherichia_coli	Gene_01848	ref|XP_6293485|	61.8	4.39852006620492e-07	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	""	Verrucomicrobiales	Bifidobacteriaceae	""	Akkermansia_muciniphila	Gene_01859	ref|XP_5244616|	94.8	2.15204550356874e-12	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Firmicutes	Bacteroidia	Clostridiales	""	Bifidobacterium	Escherichia_coli	Gene_01861	ref|XP_7748618|	60	4.02841087143319e-06	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Clostridiales	""	""	Akkermansia_muciniphila	Gene_01864	ref|XP_4347939|	76.5	1.66904331660885e-16	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	Enterobacterales	Enterobacteriaceae	Akkermansia	Bacteroides_fragilis	Gene_01868	ref|XP_3053086|	74.7	2.91389213372281e-28	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Clostridia	""	Lachnospiraceae	""	Bifidobacterium_longum	Gene_01882	ref|XP_1283472|	61	2.0699236867794e-33	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Bacteroidales	Enterobacteriaceae	Escherichia	Bifidobacterium_longum	Gene_01884	ref|XP_7454144|	68.3	2.20360254553491e-13	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	""	Verrucomicrobiales	Ruminococcaceae	Akkermansia	Escherichia_coli	Gene_01893	ref|XP_3191328|	94.3	1.35471932040415e-22	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Bacteroidia	Enterobacterales	""	""	Escherichia_coli	Gene_01897	ref|XP_4102604|	75.5	9.69448208995295e-48	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Bifidobacteriales	""	Bacteroides	Bacteroides_fragilis	Gene_01901	ref|XP_1910119|	98.4	1.28337334585976e-32	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Enterobacterales	Enterobacteriaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01904	ref|XP_8599782|	90.8	6.93562650720342e-15	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Bacteroidales	Ruminococcaceae	Bifidobacterium	Bacteroides_fragilis	Gene_01907	ref|XP_9557860|	76.3	4.13591148375219e-47	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	Bifidobacteriales	Ruminococcaceae	Bacteroides	Bifidobacterium_longum	Gene_01913	ref|XP_3802926|	77.5	1.08716052040833e-08	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Clostridiales	Enterobacteriaceae	Bifidobacterium	""	Gene_01914	ref|XP_1954509|	99.2	3.402595680085e-45	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Actinobacteria	Verrucomicrobiales	""	Escherichia	Bacteroides_fragilis	Gene_01915	ref|XP_4051891|	73.5	1.84768381440181e-16	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	Verrucomicrobiales	Bacteroidaceae	""	Akkermansia_muciniphila	Gene_01921	ref|XP_1347953|	98.2	2.4620285193886e-14	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Verrucomicrobiae	""	Enterobacteriaceae	Akkermansia	""	Gene_01926	ref|XP_4120961|	79.2	4.06006392776813e-48	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Bacteroidales	Ruminococcaceae	Bacteroides	Akkermansia_muciniphila	Gene_01930	ref|XP_5520397|	90	6.7884290043959e-07	lipoprotein	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Actinobacteria	Clostridia	Bifidobacteriales	Enterobacteriaceae	Bacteroides	Escherichia_coli	Gene_01932	ref|XP_6419030|	68.4	1.82215877008467e-14	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Proteobacteria	""	Bacteroidales	Enterobacteriaceae	Bacteroides	""	Gene_01935	ref|XP_5325380|	86	2.21490226036236e-38	adhesin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Bacteroidia	Enterobacterales	Bacteroidaceae	Akkermansia	Escherichia_coli	Gene_01937	ref|XP_6920143|	76.5	2.37557353685234e-32	flagellin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	""	Verrucomicrobiae	Bifidobacteriales	Enterobacteriaceae	Escherichia	Faecalibacterium_prausnitzii	Gene_01942	ref|XP_7616476|	81.6	4.01798287673401e-12	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Verrucomicrobiae	Bacteroidales	Enterobacteriaceae	Akkermansia	Bifidobacterium_longum	Gene_01956	ref|XP_1015214|	85.9	2.46187837205929e-46	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Gammaproteobacteria	Bifidobacteriales	Bacteroidaceae	""	Escherichia_coli	Gene_01959	ref|XP_3639668|	67	1.72489065953006e-42	pilin	FALSE	FALSE	TRUE	FALSE	2
+Bacteria	Bacteroidetes	Verrucomicrobiae	""	Bacteroidaceae	Bifidobacterium	Faecalibacterium_prausnitzii	Gene_01961	ref|XP_7329543|	75.5	6.20945915069548e-45	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Verrucomicrobiae	Verrucomicrobiales	Enterobacteriaceae	Escherichia	Escherichia_coli	Gene_01962	ref|XP_4351841|	72.1	9.63225539632544e-42	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Proteobacteria	Bacteroidia	Bacteroidales	Bifidobacteriaceae	Bacteroides	Akkermansia_muciniphila	Gene_01963	ref|XP_4372615|	73.7	5.31963442384229e-39	toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Firmicutes	Clostridia	""	Ruminococcaceae	""	Bacteroides_fragilis	Gene_01967	ref|XP_3798222|	71.6	8.6154551865933e-11	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	""	Enterobacteriaceae	Bifidobacterium	Escherichia_coli	Gene_01975	ref|XP_4223808|	70.7	1.07413542935758e-23	effector protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	Gammaproteobacteria	""	Bifidobacteriaceae	Akkermansia	Faecalibacterium_prausnitzii	Gene_01982	ref|XP_5954786|	89.5	2.16455496010244e-19	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Actinobacteria	""	""	Enterobacteriaceae	""	Escherichia_coli	Gene_01983	ref|XP_7880604|	78.7	2.75313287191036e-39	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Bacteroidetes	Actinobacteria	Bacteroidales	Ruminococcaceae	Bacteroides	Bifidobacterium_longum	Gene_01989	ref|XP_2886290|	99	4.03860577083545e-26	secretion system protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Gammaproteobacteria	""	Bacteroidaceae	Bifidobacterium	Bifidobacterium_longum	Gene_01992	ref|XP_6884544|	93.3	2.70587007094955e-10	quorum sensing protein	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	""	Clostridia	Enterobacterales	Lachnospiraceae	Bacteroides	Bacteroides_fragilis	Gene_01996	ref|XP_1379111|	91	4.42556073195524e-29	pore-forming toxin	FALSE	TRUE	FALSE	FALSE	2
+Bacteria	Verrucomicrobia	Clostridia	""	""	Escherichia	Bifidobacterium_longum	Gene_01999	ref|XP_6574693|	72.4	1.96176386844511e-21	flagellin	FALSE	FALSE	TRUE	FALSE	2
